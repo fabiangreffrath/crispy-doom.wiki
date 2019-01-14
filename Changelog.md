@@ -272,7 +272,7 @@ This release introduces some new features and numerous improvements and bug fixe
  * Toggling "always run" now plays a sound.
  * 16 sprite rotations are now supported.
  * Negative player health that can be shown optionally.
-Thanks to JNechaevsky for suggesting all of the above!
+   Thanks to JNechaevsky for suggesting all of the above!
  * Smooth freelook and weapon recoil has been implemented by AlexMax, thanks for that!
  * DMENUPIC is now used instead of TITLEPIC for the BFG Edition of DOOM2.WAD.
  * The screenshot filename limit has been increased according to bzzrak's suggestion.
@@ -386,16 +386,16 @@ This is mostly a bug-fix release with only few new features.
 **The Good, the Bad, the Ugly**
 
  * For the first time, this release of Crispy Doom is accompanied by some kind of a "Music Pack". It contains the fluidsynth library and all the libraries that it depends on, bundled with a freely-available soundfont. In order to use this "Music Pack", download the ZIP archive, extract its content into your Crispy Doom directory, select the "Native MIDI" music device and start Crispy Doom from the `crispy-doom-music-pack.bat` batch file. This file sets some environment variables that are required to convince the SDL_Mixer library to use fluidsynth with the bundled soundfont for music rendering. The Music Pack is available for download here:
-: http://www.greffrath.com/~fabian/crispy-doom-music-pack_2.zip
+   http://www.greffrath.com/~fabian/crispy-doom-music-pack_2.zip
  * From this release on, Crispy Doom will get released without Crispy Heretic, Hexen and Strife. These three games haven't seen any serious development in the past two years and have only been carried as dead freight. This situation will not change until someone volunteers to take over active maintenance of these ports.
  * From this release on, the official Win32 binaries will be build on MSYS2. The supplemental shared libraries bundled with the release will also be taken from this distribution. Since ABI-compatibility with the libraries bundled with former releases cannot be guaranteed, it is recommended to install this release into a clean directory and not mix up the libraries with other releases.
 
 **Features**
 
  * A **variable frame rate** mode has been added. In addition to 35 fps mode which is the coarse, though original, frame rate on the one hand and completely uncapped frame rate, which burns up CPU cycles and battery, this adds two new rendering modes:
-** 60 fps may be ideal for those playing Doom on an LCD screen which tend to refresh with that rate,
-** 70 fps which means each tick is rendered twice (with interpolation) which may look much better on CRT screens.
-:Thanks to plumsinus, Zodomaniac and Danfun64 for testing this feature.
+   * 60 fps may be ideal for those playing Doom on an LCD screen which tend to refresh with that rate,
+   * 70 fps which means each tick is rendered twice (with interpolation) which may look much better on CRT screens.
+   Thanks to plumsinus, Zodomaniac and Danfun64 for testing this feature.
  * Support for **ANIMATED and SWITCHES lumps** has been added. Likewise, support for **MBF sky transfer** linedefs has been added. All the code has been blatantly taken from MBF. Thanks to plumsinus for suggesting these features and to Breeder for reporting a char signedness issue and confirming the fix on the Doomworld forums.
 
 **Improvements**
@@ -664,9 +664,9 @@ Further changes that have accumulated in the short time frame include:
  * In menus, numerical values are now always shown next to sliders.
  * Setting mouse sensitivity to 0 now disables the corresponding axis entirely.
  * The Crispness menu has got a complete overhaul:
-** The in-game "Crispness" menu now has a solid background. There was too much text displayed and the game graphics in the background were too distracting for it to remain legible.
-** The menu items are now ordered into "Visual", "Tactical" and "Physical" categories.
-** Disabled menu items are now indicated by darker colors.
+   * The in-game "Crispness" menu now has a solid background. There was too much text displayed and the game graphics in the background were too distracting for it to remain legible.
+   * The menu items are now ordered into "Visual", "Tactical" and "Physical" categories.
+   * Disabled menu items are now indicated by darker colors.
 
 **More victims of the feature clean-up**
 
@@ -689,27 +689,27 @@ This is a major Crispy Doom release, because it has merged the Chocolate Doom 2.
 **"Back to the Roots" campaign**
 
  * For the current release, Crispy Doom has undergone a strict feature revision. Features that are considered demo or netgame critical but are not user-visible enough to justify a dedicated switch, have been removed. This has been done to avoid development two separate feature sets, one for demos and net games and one for regular play, and to generally remain closer to actual Vanilla Doom behaviour. As a rule of thumb, features which affect the BFG Edition support, especially the No Rest For The Living expansion, and features which affect level progression in general have been left intact. Furthermore, using cheats is considered at own risk (they are disabled in netgames and screw up demo recording anyway), so they are no longer restricted to single player games.
-** It is not possible anymore to switch between the regular fist and the chainsaw.
-** A new level will not automatically start with the chainsaw anymore if the previous one was quit with the fist.
-** The "restart level" and "go to next level" keys are considered as shortcuts to the IDCLEV cheat and are thus treated as such, i.e. they are only disabled in net games.
-** The monster corpse flipping feature (based on randomization of monster corpse health values) is now unconditionally enabled, it is considered harmless.
-** The vertical bobbing of ammo released by killed monsters has been removed, it has been shown to desync demos.
-** The ability to gib a monster with the SSG has been removed, it has caused demos to instantly desync whenever it occured. However, that feature is not lost forever, it has already been merged into Doom Retro in the mean time.
-** The weapon sprite is now unconditionally centered during shooting, but only horizontally. The vertical position affects the weapon lowering and raising times which in turn affect demo sync.
-** The behaviour of the "Run" key when resurrecting a dead player has been switched. If it is held down, the most current savegame is now reloaded. If it is not pressed, the level now starts from scratch, just as in Vanilla Doom.
-** Furthermore, for a cleaner diff relative to Chocolate Doom, the code added or changed by Crispy Doom has been extensively documented, commented, restructured and cleaned up where appropriate.
+   * It is not possible anymore to switch between the regular fist and the chainsaw.
+   * A new level will not automatically start with the chainsaw anymore if the previous one was quit with the fist.
+   * The "restart level" and "go to next level" keys are considered as shortcuts to the IDCLEV cheat and are thus treated as such, i.e. they are only disabled in net games.
+   * The monster corpse flipping feature (based on randomization of monster corpse health values) is now unconditionally enabled, it is considered harmless.
+   * The vertical bobbing of ammo released by killed monsters has been removed, it has been shown to desync demos.
+   * The ability to gib a monster with the SSG has been removed, it has caused demos to instantly desync whenever it occured. However, that feature is not lost forever, it has already been merged into Doom Retro in the mean time.
+   * The weapon sprite is now unconditionally centered during shooting, but only horizontally. The vertical position affects the weapon lowering and raising times which in turn affect demo sync.
+   * The behaviour of the "Run" key when resurrecting a dead player has been switched. If it is held down, the most current savegame is now reloaded. If it is not pressed, the level now starts from scratch, just as in Vanilla Doom.
+   * Furthermore, for a cleaner diff relative to Chocolate Doom, the code added or changed by Crispy Doom has been extensively documented, commented, restructured and cleaned up where appropriate.
 
 **Support for BEX files and lumps**
 
  * Support for DEHACKED lumps or files in the BEX format (established in Boom and MBF) has been added. The implementation is considered complete and supports the following features:
-** BITS mnemonics in regular "Things" sections,
-** [CODEPTR] sections,
-** [PARS] sections,
-** INCLUDE directives for which the following additional rules apply:
-*** DEHACKED lumps loaded from PWADs may not include files,
-*** files that have already been included may not include other files,
-*** files included with the INCLUDE NOTEXT directive will have their regular "Text" sections ignored;
-** [STRINGS] sections. Support for the latter has been merged from Chocolate Doom, but is enabled in Crispy Doom without any further restrictions.
+   * BITS mnemonics in regular "Things" sections,
+   * [CODEPTR] sections,
+   * [PARS] sections,
+   * INCLUDE directives for which the following additional rules apply:
+     * DEHACKED lumps loaded from PWADs may not include files,
+     * files that have already been included may not include other files,
+     * files included with the INCLUDE NOTEXT directive will have their regular "Text" sections ignored;
+   * [STRINGS] sections. Support for the latter has been merged from Chocolate Doom, but is enabled in Crispy Doom without any further restrictions.
 
 **Menu improvements**
 
@@ -785,9 +785,9 @@ Crispy Doom 1.5 "Supernova" has been released on August 18, 2014.
 **Gameplay**
 
  * Automap improvements:
-** Exit lines are now drawn in white.
-** Corpses are now shown as gray rectangles when the `IDDT` cheat is active.
-** The disappearance of map and grid lines when zooming far out in huge maps has been fixed.
+   * Exit lines are now drawn in white.
+   * Corpses are now shown as gray rectangles when the `IDDT` cheat is active.
+   * The disappearance of map and grid lines when zooming far out in huge maps has been fixed.
 
  * A new, unique `SPECHITS` cheat has been added that triggers (by either using, shooting or crossing) all special lines available in the map **at once** -- including lines that require a key to get activated but excluding teleporters and level exits. *While this cheat may appear completely pointless at first, it has proven useful for debugging purposes and allows map designers to "just see what happens if...". Be warned, however, that using this cheat may leave the map in a completely inconsistent state and may cause several overflows and unpredictable behaviour. Furthermore, please note that doors which can be activated from both sides will not move at all, because they will be opened by one `linedef` and closed again by the other one in the same gametic.*
  * The `ID[K]FA` cheats now give the backpack to the player.
@@ -803,30 +803,30 @@ Crispy Doom 1.5 "Supernova" has been released on August 18, 2014.
 **Technical**
 
  * Compatibility improvements:
-** The default amount of RAM that is allocated for the game has been doubled to `32 MB`, the minimal amount has been quadrupled to `16 MB`. 
-** The "Medusa" effect from multi-patch textures has been fixed by lazily replacing (and slightly adapting) `R_DrawColumnInCache()`, `R_GenerateComposite()` and `R_GenerateLookup()` in `src/doom/r_data.c` with Lee Killough's implementations from MBF.
-** The "Tutti Frutti" effect from short textures has been fixed by (again lazily) replacing `R_DrawColumn()` in `src/doom/r_draw.c` with Lee Killough's implementation from MBF. *However, this fix has not yet been applied to the other column drawing functions, namely `R_Draw{Fuzz,Translated,TL}Column[Low]()`.*
-** The `MAXVISSPRITES`, `MAXVISPLANES` and `MAXDRAWSEGS` limits have been entirely removed (*i.e. the formerly static arrays now get resized dynamically*), using no Boom-derived code at all. *However, for performance reasons (mostly sprite ordering in `R_SortVisSprites()`), the `MAXVISSPRITES` limit is currently capped at 4096 (i.e. `32 x` Vanilla `MAXVISSPRITES` limit).*
-** The `MAXSEGS` limit has been raised from `32` to `(SCREENWIDTH/2+1)`, i.e. the same value found in MBF.
-** The `BLOCKMAP` limit has been removed, using code from PrBoom+.
-** Support for extended nodes has been implemented, again using code from PrBoom+.
-** The `MAX_ADJOINING_SECTORS` limit (*formerly up to `20` adjoining sectors*) has been removed, while keeping the one overflow (*i.e. if `h == 21`*) that could possibly get emulated intact -- based on code adapted from PrBoom+.
-** The Vanilla savegame and demo limits are now unconditionally disabled.
-** When entering an unknown special sector, the game will not crash with an error message anymore but merely print a warning.
-** The file size limit (`96 kB`) for MID files inside PWADs has been disabled.
-** Common mapping errors (*e.g. missing `sidedefs`*) are now fixed upon loading the maps, using code adapted from PrBoom+.
-** A [[doom:Hall_of_mirrors_effect|HOM]] is fixed if both `ceilingplane` and `floorplane` are the same visplane (e.g. both are skies).
-** An integer overflow in `SlopeDiv()` has been fixed that formerly lead to an open subsector and thus a giant slime trail in `nuts.wad`.
-: All of the above changes make it possible to properly play (and save, and exit, and record and playback demos in) *Fraken*maps like e.g. `nuts.wad`, `arcadia.wad` and all of `NOVA.wad` -- gosh, what broken mess. :p
+   * The default amount of RAM that is allocated for the game has been doubled to `32 MB`, the minimal amount has been quadrupled to `16 MB`. 
+   * The "Medusa" effect from multi-patch textures has been fixed by lazily replacing (and slightly adapting) `R_DrawColumnInCache()`, `R_GenerateComposite()` and `R_GenerateLookup()` in `src/doom/r_data.c` with Lee Killough's implementations from MBF.
+   * The "Tutti Frutti" effect from short textures has been fixed by (again lazily) replacing `R_DrawColumn()` in `src/doom/r_draw.c` with Lee Killough's implementation from MBF. *However, this fix has not yet been applied to the other column drawing functions, namely `R_Draw{Fuzz,Translated,TL}Column[Low]()`.*
+   * The `MAXVISSPRITES`, `MAXVISPLANES` and `MAXDRAWSEGS` limits have been entirely removed (*i.e. the formerly static arrays now get resized dynamically*), using no Boom-derived code at all. *However, for performance reasons (mostly sprite ordering in `R_SortVisSprites()`), the `MAXVISSPRITES` limit is currently capped at 4096 (i.e. `32 x` Vanilla `MAXVISSPRITES` limit).*
+   * The `MAXSEGS` limit has been raised from `32` to `(SCREENWIDTH/2+1)`, i.e. the same value found in MBF.
+   * The `BLOCKMAP` limit has been removed, using code from PrBoom+.
+   * Support for extended nodes has been implemented, again using code from PrBoom+.
+   * The `MAX_ADJOINING_SECTORS` limit (*formerly up to `20` adjoining sectors*) has been removed, while keeping the one overflow (*i.e. if `h == 21`*) that could possibly get emulated intact -- based on code adapted from PrBoom+.
+   * The Vanilla savegame and demo limits are now unconditionally disabled.
+   * When entering an unknown special sector, the game will not crash with an error message anymore but merely print a warning.
+   * The file size limit (`96 kB`) for MID files inside PWADs has been disabled.
+   * Common mapping errors (*e.g. missing `sidedefs`*) are now fixed upon loading the maps, using code adapted from PrBoom+.
+   * A [[doom:Hall_of_mirrors_effect|HOM]] is fixed if both `ceilingplane` and `floorplane` are the same visplane (e.g. both are skies).
+   * An integer overflow in `SlopeDiv()` has been fixed that formerly lead to an open subsector and thus a giant slime trail in `nuts.wad`.
+   All of the above changes make it possible to properly play (and save, and exit, and record and playback demos in) *Fraken*maps like e.g. `nuts.wad`, `arcadia.wad` and all of `NOVA.wad` -- gosh, what broken mess. :p
 
  * Enemy targets and tracers are now preserved when saving and loading a game. *This is achieved by enumerating all thinker pointers upon saving a game and storing the corresponding indices in the `mobj->target` and `mobj->tracers` fields instead of the actual pointers. When loading a game, after all the thinkers have been restored, the reverse process is applied and all indices in the `mobj->target` and `mobj->tracers` fields are replaced by the corresponding current pointers again. This process is completely Vanilla compatible, as Vanilla will ignore the contents of the `mobj->target` and `mobj->tracers` fields anyway and overwrite them with `NULL` when loading a game. Otherwise, when loading a game saved in Vanilla, the contents of the `mobj->target` and `mobj->tracers` fields will not match any of the indices expected by Crispy Doom and will thus get overwritten with `NULL`, just as in Vanilla.*
  * Games saved in a map with an active cube spitter will not cause a crash anymore when loaded again. *When awakened, the cube spitter counts the number of spawn spots and saves them in the `numbraintargets` variable. However, in Vanilla its value is not recalculated when loading a game. This has been fixed by calling `A_BrainAwake()` again if `numbraintargets == 0`.*
 
  * Mouse look improvements:
-** Vertical mouse movement has been vastly smoothened by adjusting the scale instead of the mouse delta. *In the former implementation the vertical mouse delta was scaled down by `1/8`, i.e. the lower three bits were discarded. So by moving the mouse really slowly, it was possible to not change `lookdir` at all when the delta on every tic was less than `8`. This has been fixed by moving the division into the rendering and slope calculations and scaling all the constants up by factor 8.* Thanks to clarry of the doomworld forum for this highly appreciated patch!
-** Centering the view with the mouse button assigned to mouse look is now more lenient. Any click with that button that is shorter than `6 tics` will now center the view.
-** The view is now smoothly centered after teleporting.
-** *The `yslope[i]` array is not recalculated anymore in `R_SetupFrame()` for each frame when `lookdir` changes; instead a lookup table is calculated once in `R_ExecuteSetViewSize`.*
+   * Vertical mouse movement has been vastly smoothened by adjusting the scale instead of the mouse delta. *In the former implementation the vertical mouse delta was scaled down by `1/8`, i.e. the lower three bits were discarded. So by moving the mouse really slowly, it was possible to not change `lookdir` at all when the delta on every tic was less than `8`. This has been fixed by moving the division into the rendering and slope calculations and scaling all the constants up by factor 8.* Thanks to clarry of the doomworld forum for this highly appreciated patch!
+   * Centering the view with the mouse button assigned to mouse look is now more lenient. Any click with that button that is shorter than `6 tics` will now center the view.
+   * The view is now smoothly centered after teleporting.
+   * *The `yslope[i]` array is not recalculated anymore in `R_SetupFrame()` for each frame when `lookdir` changes; instead a lookup table is calculated once in `R_ExecuteSetViewSize`.*
 
  * All PWADs given as arguments to the `-file` parameter will now get merged as if they were passed to the `-merge` parameter.
  * It is now possible to scroll through the menus with the same mouse buttons that are assigned for changing to the previous/next weapon -- which are usually mouse wheel down/up, respectively.
@@ -848,23 +848,23 @@ Crispy Doom 1.4 has been released on June 12, 2014.
 **Gameplay**
 
  * Players are now allowed to walk over or underneath shootable objects, i.e. monsters and barrels. This needs to be explicitely enabled in *crispy-doom-setup*, but is disabled by default and generally only available in single-player games.
-: Some restrictions still apply to this feature:
-:# Only the player can walk over or underneath other objects, monsters can not. This prevents multiple monsters from piling up and avoids the need for more complicated measures in the code that would potentially break compatibility.
-:# It is only allowed to walk over or underneath shootable objects. Most other objects in Doom have arbitrary heights hard-coded into the engine which do not necessarily match the actual appereance in the game.
-:# Melee attacks across differences heights are entirely unaffected by this feature.
+   Some restrictions still apply to this feature:
+   * Only the player can walk over or underneath other objects, monsters can not. This prevents multiple monsters from piling up and avoids the need for more complicated measures in the code that would potentially break compatibility.
+   * It is only allowed to walk over or underneath shootable objects. Most other objects in Doom have arbitrary heights hard-coded into the engine which do not necessarily match the actual appereance in the game.
+   * Melee attacks across differences heights are entirely unaffected by this feature.
  * Automap improvements: 
-** Keyed doors are now drawn in their respective colors.
-** Thus, in order to distinguish red-keyed doors from regular walls (which were formerly drawn in red) and yellow-keyed doors from walls with ceiling level changes (which were formerly drawn in yellow), these are now drawn in darker red and yellow colors, respectively.
-** Furthermore, teleporters (which were formerly drawn in just that darker red color) are now drawn in green. Additionally, WR teleporters (*linedef type #97*) are now also drawn in green if they are not secret.
-** When the `IDDT` cheats are active:
-*** Secret sector boundaries are now drawn in purple until they are revealed (*i.e. as long as `sector->special == 9`*).
-*** Keys are now shown as crosses in their respective colors.
-*** The triangle size now represents the actual thing size.
-*** Countable kills are now shown as red and countable items as yellow triangles.
-** Episode and Map are now explicitely shown in the automap if the map title string has been modified by means of dehacked.
+   * Keyed doors are now drawn in their respective colors.
+   * Thus, in order to distinguish red-keyed doors from regular walls (which were formerly drawn in red) and yellow-keyed doors from walls with ceiling level changes (which were formerly drawn in yellow), these are now drawn in darker red and yellow colors, respectively.
+   * Furthermore, teleporters (which were formerly drawn in just that darker red color) are now drawn in green. Additionally, WR teleporters (*linedef type #97*) are now also drawn in green if they are not secret.
+   * When the `IDDT` cheats are active:
+     * Secret sector boundaries are now drawn in purple until they are revealed (*i.e. as long as `sector->special == 9`*).
+     * Keys are now shown as crosses in their respective colors.
+     * The triangle size now represents the actual thing size.
+     ** Countable kills are now shown as red and countable items as yellow triangles.
+   * Episode and Map are now explicitely shown in the automap if the map title string has been modified by means of dehacked.
  * HUD improvements:
-** When either the God Mode cheat or the Invincibility powerup are active, Health and Armor values on the status bar are now printed in gray.
-** When the fist is selected and the Berserk Pack is active, its sprite is now drawn into the previously empty Ammo field in the Crispy HUD.
+   * When either the God Mode cheat or the Invincibility powerup are active, Health and Armor values on the status bar are now printed in gray.
+   * When the fist is selected and the Berserk Pack is active, its sprite is now drawn into the previously empty Ammo field in the Crispy HUD.
 
 **Technical**
 
@@ -928,13 +928,12 @@ Crispy Doom 1.2 has been released on April 10, 2014.
 It is mostly a bug fix release to fix the jerky mouse look in Crispy Doom 1.1. If you were unsatisfied with the mouse look performance of Crispy Doom 1.1 it is highly recommended to upgrade to Crispy Doom 1.2:
 
  * Unjerkify mouse look.
-
-** In Crispy Doom 1.1 vertical mouse movement changed the `look` variable which decided how the actual `player->lookdir` variable will be changed in the next game tic. However, the `look` variable is intended for keyboard use and changes the lookdir in rather coarse steps. The code has been changed to now act directly on the `player->lookdir` variable which provides for a much smoother mouse look.
-** Mouse sensitivity selection is moved into a separate sub-menu of the Options menu.
-** Allow to set separate values for horizontal and vertical mouse sensitivity in both the Options menu and in *crispy-doom-setup*.
-** Increase mouse sensitivity thermometer range up to 20.
-** Fix a crash in the Options menu when mouse sensitivity exceeds the maximum value. Instead, allow to exceed the thermometer range and print values next to it.
-** Fix slopes for bullets and missiles that would not have hit a target anyway. This means that missed shots will now go into the actual vertical direction looked into. However, auto-aim will still work and guide shots to their aim. This feature is only enabled in single-player games (though probably harmless).
+   * In Crispy Doom 1.1 vertical mouse movement changed the `look` variable which decided how the actual `player->lookdir` variable will be changed in the next game tic. However, the `look` variable is intended for keyboard use and changes the lookdir in rather coarse steps. The code has been changed to now act directly on the `player->lookdir` variable which provides for a much smoother mouse look.
+   * Mouse sensitivity selection is moved into a separate sub-menu of the Options menu.
+   * Allow to set separate values for horizontal and vertical mouse sensitivity in both the Options menu and in *crispy-doom-setup*.
+   * Increase mouse sensitivity thermometer range up to 20.
+   * Fix a crash in the Options menu when mouse sensitivity exceeds the maximum value. Instead, allow to exceed the thermometer range and print values next to it.
+   * Fix slopes for bullets and missiles that would not have hit a target anyway. This means that missed shots will now go into the actual vertical direction looked into. However, auto-aim will still work and guide shots to their aim. This feature is only enabled in single-player games (though probably harmless).
 
  * Monster death sprites and corpses are now flipped randomly. While the idea is stolen from Doom Retro, the implementation is completely different. The flipping decision is based on the value of `thing->health`, which is randomized in Doom, since all damage done by weapons is already randomized. Once a monster is dead (i.e. `thing->flags & MF_CORPSE`), this value remains constant. Although probably harmless, this feature is also only available in single-player games.
  * Fix different view frames for normal fullscreen mode and Crispy HUD.
@@ -951,8 +950,8 @@ Crispy Doom 1.1 has been released on April 5, 2014.
 
  * **Minimal HUD:** When the view size is increased one step beyond fullscreen, a minimal HUD is displayed which only shows the numbers of the status bar without its background.
  * **Colored Patches and Sprites:** Color translation lookup tables have been ported over from Boom 2.02. They can be used to (optionally) colorize the numbers on the status bar, the HUD font and also the blood of certain monsters.
-** **Colored Status Bar Number:** The numbers displayed in the status bar or the minimal HUD can get colorized depending on their value. If enabled, health is colored red, yellow, green or blue for values up to 25%, 50%, 100% and above 100% respectively. Ammo is colored red, yellow and green for values up to 25%, 50%, 100% of the *initial* maximum ammo, respectively. Excess ammo, that can only be carried when a backpack has been found, gets colored blue. Armor is colored green or blue depending on the type of armor the player currently wears, red means no armor. Colored numbers in the status bar can be enabled in the *crispy-doom-setup* tool and are disabled by default.
-** **Colored Blood:** Blood is now colored depending on the monster class. Spectres and invisible players will now bleed spectre blood, Lost Souls will now bleed Puffs (*since spawning Puffs demands the RNG differently than spawning Blood, this feature is only enabled in single player games*), Cacodemons bleed blue blood and Hell Knights and Barons of Hell bleed green blood. *This feature required pointing the `target` field of the blood `mobj_t struct` to the monster `mobj_t struct` and furthermore the addition of another field to the `vissprite_t struct` to keep track of the object that a sprite belongs to. This is considered [https://www.doomworld.com/vb/post/1254800 harmless], though).
+   * **Colored Status Bar Number:** The numbers displayed in the status bar or the minimal HUD can get colorized depending on their value. If enabled, health is colored red, yellow, green or blue for values up to 25%, 50%, 100% and above 100% respectively. Ammo is colored red, yellow and green for values up to 25%, 50%, 100% of the *initial* maximum ammo, respectively. Excess ammo, that can only be carried when a backpack has been found, gets colored blue. Armor is colored green or blue depending on the type of armor the player currently wears, red means no armor. Colored numbers in the status bar can be enabled in the *crispy-doom-setup* tool and are disabled by default.
+   * **Colored Blood:** Blood is now colored depending on the monster class. Spectres and invisible players will now bleed spectre blood, Lost Souls will now bleed Puffs (*since spawning Puffs demands the RNG differently than spawning Blood, this feature is only enabled in single player games*), Cacodemons bleed blue blood and Hell Knights and Barons of Hell bleed green blood. *This feature required pointing the `target` field of the blood `mobj_t struct` to the monster `mobj_t struct` and furthermore the addition of another field to the `vissprite_t struct` to keep track of the object that a sprite belongs to. This is considered [https://www.doomworld.com/vb/post/1254800 harmless], though).
  * **Translucency:** Translucency support has been ported over from Boom 2.02. As in Boom, the nececssary color tinting lookup table is created once at startup and then cached on the hard disk for subsequent uses, alternatively it can be supplied as a lump or in a PWAD file. The same objects as in Boom 2.02 have been tagged as translucent in `mobjinfo[]`. Additionally, rocket and barrel explosions, Lost Soul and Pain Elemental explosions, and the explosions of the Boss Brain (Icon of Sin) have been tagged translucent. Also, if a monster gets resurrected by an Arch Vile from a pool of blood and turns into a "[[doom:Ghost_monster|ghost monster]]" it will rise from the dead as translucent. Translucency can generally be enabled in the *crispy-doom-setup* tool and is disabled by default.
  * **Shaded Menus:** The background is shaded when a menu is active or when the game is paused. Furthermore, menu entries that currently make no sense, e.g. *Save Game* or *End Game* when no game is active, are shaded. Also, empty savegame slots are shaded in the *Load Game* menu.
 
@@ -960,7 +959,7 @@ Crispy Doom 1.1 has been released on April 5, 2014.
 
  * **Free Look:** Free look support has been ported over from Chocolate Hexen. It is now possible to look up and down up to a certain degree using the keyboard or mouse. Using the latter, it is possible to change the viewing angle by pressing a certain key and moving the mouse vertically. Single-clicking that key without moving the mouse will center the view again. It is furthermore possible to activate permanent mouse look. Mouse viewing may feel a bit jerky, because the view angle is only increased in integers. To enable mouse viewing without also enabling vertical mouse movement, the `-novert` command line parameter had to be modified to only apply to vertical *translational* movement. Since both free look and permanent mouse look require stretching the sky texture, they need to get enabled in the *crispy-doom-setup* tool and are disabled by default.
  * **Jumping:** Jumping support has been ported over from Chocolate Hexen. It needs to get enabled in the *crispy-doom-setup* tool and is of course disabled by default. Since jumping involves in-air movement which may cause demos or network games to desync, this feature is entirely disabled when not in a single player game.
-: *To achieve the above two features without sacrificing savegame compatibility with Chocolate Doom, a new `player2_t struct` has been introduced into the code to hold the additional player-speficic variables. This means that viewing angle and jumping state are not saved in savegames.*
+   To achieve the above two features without sacrificing savegame compatibility with Chocolate Doom, a new `player2_t struct` has been introduced into the code to hold the additional player-speficic variables. This means that viewing angle and jumping state are not saved in savegames.*
  * **Autorun:** When the autorun feature is active, using the "run" key will result in walking at normal speed.
  * **Laser Pointer:** A red laser pointer dot can be shown in the center of the screen to help for aiming. Optionally, the color of the dot can change from red to yellow if a target is within reach. Both options need to be enabled in the *crispy-doom-setup* tool and are disabled by default.
  * **Secret Message:** A centered "A secret is revealed!" message is printed in a golden font and a sound is played when a secret is found. This can be enabled in the *crispy-doom-setup* tool and is disabled by default.
@@ -997,7 +996,7 @@ Crispy Doom now comes with its own dedicated setup tool called *crispy-doom-setu
  * Enable free look [*]
  * Enable permanent mouse look
 
-: The items marked with an asterisk require the setting of additional keys in the "Keyboard" or "Mouse" sections, respectively.
+   The items marked with an asterisk require the setting of additional keys in the "Keyboard" or "Mouse" sections, respectively.
 
 **Non-Doom Ports**
 
@@ -1078,7 +1077,7 @@ Please note that all of the above changes do **only** apply for the `doom2.wad` 
 
 Crispy Doom 1.0 is based on Chocolate Doom 2.0.0 with merged changes from the GIT master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/ecf457ddcbf481b451f37474b057a06e7d843b66 `ecf457ddcb`].
 
-== Versioning ==
+### Versioning
 
  * Crispy Doom 4.3 and 4.2 have merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/83a71dd850fb02e571e2b5117f234395f8869a11 `83a71dd8`].
  * Crispy Doom 4.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/429fa571c476bf8ffb8aa9994e63db0ef79efe23 `429fa571`].
