@@ -310,7 +310,7 @@ This release introduces some major new features as well as refinements and bug f
  * Total time for all completed levels is now counted, mostly taken from PrBoom+.
  * Extended savegames have been implemented that store the name of the WAD the current map has been loaded from. It can be toggled in the Crispness->Tactical menu and is enabled by default. When attempting to load a savegame, it is checked whether the map is restored from the same WAD file and if this check fails, the player is informed and given the choice to cancel or continue loading the savegame.
  * While at it, total level times, extra kills (i.e. respawned or resurrected monsters), [sectors with fireflicker](https://doomwiki.org/wiki/Sector_type_17_is_disabled_after_loading_a_saved_game), Automap markers and the players' lookdirs are also stored in extended savegames.
- * Furthermore, [[doom:Moving_platform_heights_not_preserved_in_saved_games|plats in stasis]] are now properly saved and restored.
+ * Furthermore, [plats in stasis](https://doomwiki.org/wiki/Moving_platform_heights_not_preserved_in_saved_games) are now properly saved and restored.
 
 **Improvements**
 
@@ -972,7 +972,7 @@ Crispy Doom 1.1 has been released on April 5, 2014.
  * **Vertical Mouse Movement:** Separate values for mouse acceleration and threshold can now be applied for the vertical axis in the *crispy-doom-setup* tool.
  * **PNG Screenshots:** Screenshots can now be taken in PNG format. This feature has been merged from Chocolate Doom and is now the default in Crispy Doom. Also, a dedicated key can be set for taking screenshots, including the "Print Screen" key.
  * **Automatic loading of DEHACKED lumps:** Chocolate Doom has got the ability to load DEHACKED lumps embedded in PWAD files via the `-dehlump` command line parameter. This feature has been merged into Crispy Doom and is now the default. It can be disabled, though, via the `-nodehlump` or `-nodeh` command line parameters. The latter does additionally disable the special treatment of the `chex.wad` and `hacx.wad` IWAD files and the `nerve.wad` PWAD file. Furthermore, error handling has been made more tolerant for embedded and automatically loaded DEHACKED lumps: If errors are detected, error messages are printed, but the game does not abort.
- * **Wolf SS:** Although all resources of the Wolf SS enemy have been entirely removed from the BFG Edition `doom2.wad` IWAD file, there is still one present in the included [[doom:MAP33:_Betray_(Xbox_Doom_II)|MAP33]]. Therefore, all Wolf SS monsters are replaced with Former Humans in single player games when the BFG Edition `doom2.wad` IWAD is in use.
+ * **Wolf SS:** Although all resources of the Wolf SS enemy have been entirely removed from the BFG Edition `doom2.wad` IWAD file, there is still one present in the included [MAP33](https://doomwiki.org/wiki/MAP33:_Betray_(Xbox_Doom_II)). Therefore, all Wolf SS monsters are replaced with Former Humans in single player games when the BFG Edition `doom2.wad` IWAD is in use.
  * **No-clip Cheats:** Both `idspispopd` and `idclip` cheats are allowed in both Doom and Doom II.
  * **Par Times:** Par times for Episode 4 of The Ultimate Doom have been taken over from the BFG Edition. Also, the par time for MAP33 of the Doom II BFG Edition now reads "SUCKS!" as in the Xbox Doom II version. Both were added in a manner that does not interfere with `statdump`'s output.
  * **Sensible Defaults:** Some default configuration values have been changed. For example, the ENDOOM screen is not displayed, the `vanilla_savegame_limit` and `vanilla_demo_limit` size limits are disabled, autorun is enabled and the game is started in full width (`screenblocks = 10`) by default.
@@ -1041,13 +1041,13 @@ The static engine limits in all four games have been raised in line with [Doom+]
 
 Limit | Chocolate Doom 2.0.0 | Chocolate Heretic 2.0.0 | Chocolate Hexen 2.0.0 | Chocolate Strife 2.0.0 | Crispy Doom 1.0 | Crispy Heretic 1.0 | Crispy Hexen 1.0 | Crispy Strife 1.0
 :---|---:|---:|---:|---:|---:|---:|---:|---:
-MAXVISPLANES  | 128    | 128    | 160    | 200    | 128*8    | 128*8     | 160*8    | 200*8
-MAXVISSPRITES | 128    | 128    | 192    | 128    | 128*8    | 128*8     | 192*8    | 128*8
-MAXDRAWSEGS   | 256    | 256    | 256    | 256    | 256*8    | 256*8     | 256*8    | 256*8
-MAXPLATS      | 30     | 30     | 30     | 30     | 30*256   | 30*256    | 30*256   | 30*256
-SAVEGAMESIZE  |        | 196608 |        |        |          | 196608*16 |          |   
-MAXLINEANIMS  | 64     | 64     | 64     | 96     | 64*256   | 64*256    | 64*256   | 96*256
-MAXOPENINGS   | 320*64 | 320*64 | 320*64 | 320*64 | 640*64*4 | 640*64*4  | 640*64*4 | 640*64*4
+MAXVISPLANES  | 128    | 128    | 160    | 200    | 128\*8    | 128\*8     | 160\*8    | 200\*8
+MAXVISSPRITES | 128    | 128    | 192    | 128    | 128\*8    | 128\*8     | 192\*8    | 128\*8
+MAXDRAWSEGS   | 256    | 256    | 256    | 256    | 256\*8    | 256\*8     | 256\*8    | 256\*8
+MAXPLATS      | 30     | 30     | 30     | 30     | 30\*256   | 30\*256    | 30\*256   | 30\*256
+SAVEGAMESIZE  |        | 196608 |        |        |          | 196608\*16 |          |   
+MAXLINEANIMS  | 64     | 64     | 64     | 96     | 64\*256   | 64\*256    | 64\*256   | 96\*256
+MAXOPENINGS   | 320\*64 | 320\*64 | 320\*64 | 320\*64 | 640\*64\*4 | 640\*64\*4  | 640\*64\*4 | 640\*64\*4
 
 **Improved Support for the BFG Edition**
 
