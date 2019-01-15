@@ -309,7 +309,7 @@ This release introduces some major new features as well as refinements and bug f
 
  * Total time for all completed levels is now counted, mostly taken from PrBoom+.
  * Extended savegames have been implemented that store the name of the WAD the current map has been loaded from. It can be toggled in the Crispness->Tactical menu and is enabled by default. When attempting to load a savegame, it is checked whether the map is restored from the same WAD file and if this check fails, the player is informed and given the choice to cancel or continue loading the savegame.
- * While at it, total level times, extra kills (i.e. respawned or resurrected monsters), [[doom:Sector_type_17_is_disabled_after_loading_a_saved_game|sectors with fireflicker]], Automap markers and the players' lookdirs are also stored in extended savegames.
+ * While at it, total level times, extra kills (i.e. respawned or resurrected monsters), [sectors with fireflicker](https://doomwiki.org/wiki/Sector_type_17_is_disabled_after_loading_a_saved_game), Automap markers and the players' lookdirs are also stored in extended savegames.
  * Furthermore, [[doom:Moving_platform_heights_not_preserved_in_saved_games|plats in stasis]] are now properly saved and restored.
 
 **Improvements**
@@ -815,7 +815,7 @@ Crispy Doom 1.5 "Supernova" has been released on August 18, 2014.
    * When entering an unknown special sector, the game will not crash with an error message anymore but merely print a warning.
    * The file size limit (`96 kB`) for MID files inside PWADs has been disabled.
    * Common mapping errors (*e.g. missing `sidedefs`*) are now fixed upon loading the maps, using code adapted from PrBoom+.
-   * A [[doom:Hall_of_mirrors_effect|HOM]] is fixed if both `ceilingplane` and `floorplane` are the same visplane (e.g. both are skies).
+   * A [HOM](https://doomwiki.org/wiki/Hall_of_mirrors_effect) is fixed if both `ceilingplane` and `floorplane` are the same visplane (e.g. both are skies).
    * An integer overflow in `SlopeDiv()` has been fixed that formerly lead to an open subsector and thus a giant slime trail in `nuts.wad`.
    All of the above changes make it possible to properly play (and save, and exit, and record and playback demos in) *Fraken*maps like e.g. `nuts.wad`, `arcadia.wad` and all of `NOVA.wad` -- gosh, what broken mess. :p
 
@@ -901,8 +901,8 @@ Crispy Doom 1.3 has been released on May 19, 2014.
  * If the player dies and the game has been loaded or saved before in the current level, that savegame is now reloaded instead of restarting the entire level from scratch. However, since this behaviour may be undesired, it is possible to suppress it by holding the "Run" key during resurrection.
  * The player view is now centered when the player dies or hits hard ground (the latter only when mouse look is disabled).
  * Existing demo files with the same file name are now saved from getting overwritten by adding a file name suffix. That is, if you run e.g. `crispy-doom -record demo` and a file called `demo.lmp` does already exist, Crispy Doom will now save the new demo as `demo-000.lmp`, or `demo-001.lmp` if that does also exist, etc.
- * Entering menus while recording demos will now pause the game to prevent [[doom:Demo_desyncing_caused_by_menu_access|instant desyncing]].
- * A [[doom:HOM|HOM]] has been added that flashes between black and red (but remains black if the *noclip* cheat is active).
+ * Entering menus while recording demos will now pause the game to prevent [instant desyncing](https://doomwiki.org/wiki/Demo_desyncing_caused_by_menu_access).
+ * A [HOM](https://doomwiki.org/wiki/Hall_of_mirrors_effect) has been added that flashes between black and red (but remains black if the *noclip* cheat is active).
  * Chocolate Doom 2.0.0 clients are now allowed to connect to Crispy Doom servers.
 
 **Experimental features**
@@ -940,7 +940,7 @@ It is mostly a bug fix release to fix the jerky mouse look in Crispy Doom 1.1. I
  * Fix a crash when attempting to test settings from *crispy-doom-setup*, merged from Chocolate Doom.
  * Fix "fast doors make two closing sounds" and "fast doors reopening with wrong sound" engine bugs.
 
-Crispy Doom 1.2 has merged all changes to the Chocolate Doom master branch up to commit [`a1b066a0eb`(https://github.com/chocolate-doom/chocolate-doom/commit/a1b066a0eb0d2cf5d17ad68ca833fcdd21f80725).
+Crispy Doom 1.2 has merged all changes to the Chocolate Doom master branch up to commit [`a1b066a0eb`](https://github.com/chocolate-doom/chocolate-doom/commit/a1b066a0eb0d2cf5d17ad68ca833fcdd21f80725).
 
 ### Changes of Crispy Doom 1.1 from Crispy Doom 1.0
 
@@ -952,7 +952,7 @@ Crispy Doom 1.1 has been released on April 5, 2014.
  * **Colored Patches and Sprites:** Color translation lookup tables have been ported over from Boom 2.02. They can be used to (optionally) colorize the numbers on the status bar, the HUD font and also the blood of certain monsters.
    * **Colored Status Bar Number:** The numbers displayed in the status bar or the minimal HUD can get colorized depending on their value. If enabled, health is colored red, yellow, green or blue for values up to 25%, 50%, 100% and above 100% respectively. Ammo is colored red, yellow and green for values up to 25%, 50%, 100% of the *initial* maximum ammo, respectively. Excess ammo, that can only be carried when a backpack has been found, gets colored blue. Armor is colored green or blue depending on the type of armor the player currently wears, red means no armor. Colored numbers in the status bar can be enabled in the *crispy-doom-setup* tool and are disabled by default.
    * **Colored Blood:** Blood is now colored depending on the monster class. Spectres and invisible players will now bleed spectre blood, Lost Souls will now bleed Puffs (*since spawning Puffs demands the RNG differently than spawning Blood, this feature is only enabled in single player games*), Cacodemons bleed blue blood and Hell Knights and Barons of Hell bleed green blood. *This feature required pointing the `target` field of the blood `mobj_t struct` to the monster `mobj_t struct` and furthermore the addition of another field to the `vissprite_t struct` to keep track of the object that a sprite belongs to. This is considered [harmless](https://www.doomworld.com/vb/post/1254800), though).
- * **Translucency:** Translucency support has been ported over from Boom 2.02. As in Boom, the nececssary color tinting lookup table is created once at startup and then cached on the hard disk for subsequent uses, alternatively it can be supplied as a lump or in a PWAD file. The same objects as in Boom 2.02 have been tagged as translucent in `mobjinfo[]`. Additionally, rocket and barrel explosions, Lost Soul and Pain Elemental explosions, and the explosions of the Boss Brain (Icon of Sin) have been tagged translucent. Also, if a monster gets resurrected by an Arch Vile from a pool of blood and turns into a "[[doom:Ghost_monster|ghost monster]]" it will rise from the dead as translucent. Translucency can generally be enabled in the *crispy-doom-setup* tool and is disabled by default.
+ * **Translucency:** Translucency support has been ported over from Boom 2.02. As in Boom, the nececssary color tinting lookup table is created once at startup and then cached on the hard disk for subsequent uses, alternatively it can be supplied as a lump or in a PWAD file. The same objects as in Boom 2.02 have been tagged as translucent in `mobjinfo[]`. Additionally, rocket and barrel explosions, Lost Soul and Pain Elemental explosions, and the explosions of the Boss Brain (Icon of Sin) have been tagged translucent. Also, if a monster gets resurrected by an Arch Vile from a pool of blood and turns into a "[ghost monster](https://doomwiki.org/wiki/Ghost_monster)" it will rise from the dead as translucent. Translucency can generally be enabled in the *crispy-doom-setup* tool and is disabled by default.
  * **Shaded Menus:** The background is shaded when a menu is active or when the game is paused. Furthermore, menu entries that currently make no sense, e.g. *Save Game* or *End Game* when no game is active, are shaded. Also, empty savegame slots are shaded in the *Load Game* menu.
 
 **Enhancements affecting gameplay**
