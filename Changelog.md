@@ -100,7 +100,7 @@ Crispy Doom 5.2 has been released on June 20, 2018. This release introduces many
  * If "Vertical Aiming" is set to "direct" and the "Highlight Crosshair on Target" feature is enabled, the crosshair will get highlighted even if the direct shot would miss but if it would hit with autoaiming enabled.
  * Demo timer shadows the FPS counter if both are enabled.
 
-Crispy Doom 5.2 is based on Chocolate Doom 3.0.0 and has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/5329fb5d75971138b20abf940ed63635bd2861e0 `5329fb5d`]
+Crispy Doom 5.2 is based on Chocolate Doom 3.0.0 and has merged all changes to the Chocolate Doom master branch up to commit [`5329fb5d`](https://github.com/chocolate-doom/chocolate-doom/commit/5329fb5d75971138b20abf940ed63635bd2861e0).
 
 ### Changes of Crispy Doom 5.1 from Crispy Doom 5.0
 
@@ -140,7 +140,7 @@ Crispy Doom 5.1 offers some new features and improvements, most of them requeste
  * VSYNC is now disabled if software rendering is enforced.
  * Support for compressed ZDBSP nodes has been brought back, it was accidentally removed in 5.0 by the switch to the SDL2-based configure script.
 
-Crispy Doom 5.1 is based on Chocolate Doom 3.0.0 and has merged all changes to the Chocolate Doom master branch, which has meanwhile merged the sdl2-branch, up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/55a1c1c9e5ddc3c4e4e27240860d48bdb5701798 `55a1c1c9`]
+Crispy Doom 5.1 is based on Chocolate Doom 3.0.0 and has merged all changes to the Chocolate Doom master branch, which has meanwhile merged the sdl2-branch, up to commit [`55a1c1c9`](https://github.com/chocolate-doom/chocolate-doom/commit/55a1c1c9e5ddc3c4e4e27240860d48bdb5701798).
 
 ### Changes of Crispy Doom 5.0 from Crispy Doom 4.3
 
@@ -158,7 +158,7 @@ Besides this major transition, it features the following changes and fixes:
  * A new `-monosfx` command line parameter has been introduced to play all sound effects in mono. Inspired by other Choco derivatives like Russian Doom and Riscos Doom.
  * Resolutions above 1920x1200 are now properly supported, thanks to SDL2-based hardware scaling.
 
-Crispy Doom 5.0 has merged all changes to the Chocolate Doom sdl2-branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/413f4ecd7aae41229cc7b40ea3275970dc18cdb4 `413f4ecd`]
+Crispy Doom 5.0 has merged all changes to the Chocolate Doom sdl2-branch up to commit [`413f4ecd`](https://github.com/chocolate-doom/chocolate-doom/commit/413f4ecd7aae41229cc7b40ea3275970dc18cdb4).
 
 ### Changes of Crispy Doom 4.3 from Crispy Doom 4.2
 
@@ -172,7 +172,7 @@ This quick fix release introduces improvements requested by ZeroMaster010 and is
  * The `-shorttics` command line option has been added to force low-resolution turning even when not recording a demo which is useful for demo run practice.
  * Smoother fake contrasts are disabled again as they disturb pixel perfect alignment for speedrunners.
 
-Crispy Doom 4.3 and 4.2 have merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/83a71dd850fb02e571e2b5117f234395f8869a11 `83a71dd8`].
+Crispy Doom 4.3 and 4.2 have merged all changes to the Chocolate Doom master branch up to commit [`83a71dd8`](https://github.com/chocolate-doom/chocolate-doom/commit/83a71dd850fb02e571e2b5117f234395f8869a11).
 
 ### Changes of Crispy Doom 4.2 from Crispy Doom 4.1
 
@@ -198,7 +198,7 @@ The changes since 4.1 are mostly polish of previously introduced features.
  * Calling `pspr` action pointers from `mobj` states and vice versa won't crash the game anymore after Zodomaniac's and JNechaevsky's investigation.
  * Menu messages are always printed with shadows regardless of which menu is the current one. Thanks to JNechaevsly for spotting this.
 
-Crispy Doom 4.3 and 4.2 have merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/83a71dd850fb02e571e2b5117f234395f8869a11 `83a71dd8`].
+Crispy Doom 4.3 and 4.2 have merged all changes to the Chocolate Doom master branch up to commit [`83a71dd8`](https://github.com/chocolate-doom/chocolate-doom/commit/83a71dd850fb02e571e2b5117f234395f8869a11).
 
 ### Changes of Crispy Doom 4.1 from Crispy Doom 4.0
 
@@ -245,7 +245,7 @@ This release adds some further polish to the engine both in terms of Vanilla bug
  * A bug that has caused Revenants firing to desync in-game demos has been fixed, allowing for multi-hour stress tests by loading a PWAD that provides DEMOx lumps containing entire speed-runs.
  * A bug has been fixed that caused the demo sequence to crash for The Ultimate Doom and Final Doom if the DEMO4 lump was missing.
 
-Crispy Doom 4.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/429fa571c476bf8ffb8aa9994e63db0ef79efe23 `429fa571`].
+Crispy Doom 4.1 has merged all changes to the Chocolate Doom master branch up to commit [`429fa571`](https://github.com/chocolate-doom/chocolate-doom/commit/429fa571c476bf8ffb8aa9994e63db0ef79efe23).
 
 ### Changes of Crispy Doom 4.0 from Crispy Doom 3.5
 
@@ -298,7 +298,7 @@ This release introduces some new features and numerous improvements and bug fixe
  * Game parameters are now re-read from the command line when starting a new game, because an in-game demo could change them in between as Zodomaniac noticed.
  * When playing demos, NERVE.WAD levels are now skipped only if map <= 9 (the game errored out on demo's MAP10 before).
 
-Crispy Doom 4.0 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/9a257cdf78ee4fa7d3de5bbb5be3ca733b06077f `9a257cdf78`].
+Crispy Doom 4.0 has merged all changes to the Chocolate Doom master branch up to commit [`9a257cdf78`](https://github.com/chocolate-doom/chocolate-doom/commit/9a257cdf78ee4fa7d3de5bbb5be3ca733b06077f).
 
 ### Changes of Crispy Doom 3.5 from Crispy Doom 3.4
 
@@ -335,7 +335,7 @@ This release introduces some major new features as well as refinements and bug f
  * The SMMU swirling flats implementation has been repaired, thanks to Bzzrak for noticing.
  * A crash is fixed when attempting to play music in a map > 9 (e.g. during demo playback) when NERVE.WAD is loaded. Thanks to nbmrjuhneibkr for the report.
 
-Crispy Doom 3.5 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/5d3c0e0a824abd076bacffcfd01a6df5765435fe `5d3c0e0a82`].
+Crispy Doom 3.5 has merged all changes to the Chocolate Doom master branch up to commit [`5d3c0e0a82`](https://github.com/chocolate-doom/chocolate-doom/commit/5d3c0e0a824abd076bacffcfd01a6df5765435fe).
 
 ### Changes of Crispy Doom 3.4 from Crispy Doom 3.3
 
@@ -354,7 +354,7 @@ This is another bug-fix release with only few new features.
  * It is now possible to bind the "180 turn" key to a mouse button. Thanks to Danfun64 for the feature request.
  * Inputs are now flipped when recording or playing back demos with `-fliplevels`. Demos with monsters will still desync, though, because of the way the flipped BLOCKMAP is processed. Thanks to Danfun64 for reporting this issue and to Jon and Linguica for nagging me to fix it.
  * The GOOBERS cheat now leaves DR-type closed doors intact.
- * An Archvile fire's `floorz` and `ceilingz` values are now updated to prevent it from jumping back and forth between the floor heights of its (faulty) spawn sector and the target's actual sector. Thanks to buvk and vadrig4r for discussing this issue and to Quasar for his excellent analysis in [https://www.doomworld.com/vb/post/1297952 this thread].
+ * An Archvile fire's `floorz` and `ceilingz` values are now updated to prevent it from jumping back and forth between the floor heights of its (faulty) spawn sector and the target's actual sector. Thanks to buvk and vadrig4r for discussing this issue and to Quasar for his excellent analysis in [this thread](https://www.doomworld.com/vb/post/1297952).
  * Removed map objects may now finish playing their sounds.  When a map object is removed from the map by P_RemoveMobj(), instead of stopping its sounds, its coordinates are transfered to a "sound object" so stereo positioning and distance calculations continue to work even after the corresponding map object has already disappeared. Thanks to Megamur for requesting and jeff-d and kb1 for discussing this feature and especially jeff-d for the original implementation idea.
  * The "power up" sound is now played when selecting the Berserk fist, but only if it is not playing already. This brings back a feature that was removed more than a year ago, because I considered it "useless" back then.
  * The "saw up" sound is now played to finish when the Chainsaw is selected.
@@ -375,7 +375,7 @@ This is another bug-fix release with only few new features.
  * A bug in the ordering of targets upon saving and loading a game has been fixed. Thanks to jeff-d for noticing.
  * The `lookdir` variable is only changed when processing a tic. Thanks to jmtd for noticing that mouselook up/down still works in single player games even when the game is paused or in a menu.
 
-Crispy Doom 3.4 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/010e52f99e74a6f85a808f3c79504d96841e2e11 `010e52f99e`].
+Crispy Doom 3.4 has merged all changes to the Chocolate Doom master branch up to commit [`010e52f99e`](https://github.com/chocolate-doom/chocolate-doom/commit/010e52f99e74a6f85a808f3c79504d96841e2e11).
 
 ### Changes of Crispy Doom 3.3 from Crispy Doom 3.2
 
@@ -429,14 +429,14 @@ This is mostly a bug-fix release with only few new features.
  * An infinite loop caused by the Demon Speed bug has been fixed. Thanks to Zodomaniac for the bug report and the savegames that helped to reproduce the issue.
  * Wording in the Crispness menu has been changed from "Missiles" to "Projectiles". Thanks again to Zodomaniac for this suggestion.
 
-Crispy Doom 3.3 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/4077f339e7a70fea357b047d8b6fd722b00f283b `4077f339e7`].
+Crispy Doom 3.3 has merged all changes to the Chocolate Doom master branch up to commit [`4077f339e7`](https://github.com/chocolate-doom/chocolate-doom/commit/4077f339e7a70fea357b047d8b6fd722b00f283b).
 
 ### Changes of Crispy Doom 3.2 from Crispy Doom 3.1
 
 Crispy Doom 3.2 has been released on Nov 4, 2015.
 This is merely a bug-fix release to fix some nasty bugs (missing icons in executables and crispy-*-setup.exe requiring admin rights) in the Windows version of Crispy Doom 3.1.
 
-Crispy Doom 3.2 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/2efd8ce2217cfbb81b9b5532228febfe32800392 `fe32800392`].
+Crispy Doom 3.2 has merged all changes to the Chocolate Doom master branch up to commit [`fe32800392`](https://github.com/chocolate-doom/chocolate-doom/commit/2efd8ce2217cfbb81b9b5532228febfe32800392).
 
 ### Changes of Crispy Doom 3.1 from Crispy Doom 3.0
 
@@ -470,13 +470,13 @@ This isn't considered a major Crispy Doom release, although it is based upon the
  * The default OPL emulation mode is now OPL3 with correctly reversed stereo channels.
  * Music lumps are now properly checked for being MP3 files. This was somehow forgotten when support for music lumps in OGG and FLAC formats has been implemented in Crispy Doom 2.3.
  * No nukage damage is applied anymore if the NOCLIP cheat is active.
- * The used Screen Mode is now always reported at start-up, Thanks to [http://www.flaterco.com/kb/DOOM/ChocolateDOOM.html FlaterCo] for the idea.
+ * The used Screen Mode is now always reported at start-up, Thanks to [FlaterCo](http://www.flaterco.com/kb/DOOM/ChocolateDOOM.html) for the idea.
  * Some information is printed to `stderr` when saving a game.
 
 **Bug Fixes**
 
  * Lost Souls aren't counted as Kills anymore, not even in the separate `extrakills` counter.
- * When a vertex would need to move more then 8 map units for fixing a slime trail in `P_RemoveSlimeTrails()`, it is probably misplaced on purpose so its original coordinate is used instead. This fixes the rendering of [https://www.doomworld.com/vb/doom-editing/74354-stupid-bsp-tricks/ Linguortals].
+ * When a vertex would need to move more then 8 map units for fixing a slime trail in `P_RemoveSlimeTrails()`, it is probably misplaced on purpose so its original coordinate is used instead. This fixes the rendering of [Linguortals](https://www.doomworld.com/vb/doom-editing/74354-stupid-bsp-tricks/).
  * Single-patched columns are normally not composited but directly read from the patch lump ignoring their `originy` value. This fixes an oddly rendered door in E3M5, thanks to ptoing and esselfortium for reporting.
  * Barrel explosions aren't randomly mirrored anymore. They have very distinct sideways shading on them and that flipping around just looks weird. Thanks to ptoing for reporting.
  * If a linedef with an untagged DR special is pushed from the wrong side, print a warning instead of crashing or exiting the game.
@@ -494,7 +494,7 @@ This isn't considered a major Crispy Doom release, although it is based upon the
  * The Berserk Pack patch is only displayed in the Ammo widget if it is actually available (i.e. not in the Shareware version).
  * If the `DSSECRET` lump is available, e.g. from a PWAD, play this instead of `DSITMBK` when a secret is revealed and the corresponding feature is enabled.
 
-Crispy Doom 3.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/ff61aa8695321e21b349583b4b43f19084d870c4 `9084d870c4`].
+Crispy Doom 3.1 has merged all changes to the Chocolate Doom master branch up to commit [`9084d870c4`](https://github.com/chocolate-doom/chocolate-doom/commit/ff61aa8695321e21b349583b4b43f19084d870c4).
 
 ### Changes of Crispy Doom 3.0 from Crispy Doom 2.3
 
@@ -557,7 +557,7 @@ This is a major Crispy Doom release, because it is based upon the Chocolate Doom
 
  * Remove `MAXVISPLANES`, `MAXDRAWSEGS`, `MAXSEGS` and `MAXVISSPRITES` limits for Crispy Heretic.
 
-Crispy Doom 3.0 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/b81ba59d6649794cfba735d1ffa0e9458a6ee486 `b81ba59d66`].
+Crispy Doom 3.0 has merged all changes to the Chocolate Doom master branch up to commit [`b81ba59d66`](https://github.com/chocolate-doom/chocolate-doom/commit/b81ba59d6649794cfba735d1ffa0e9458a6ee486).
 
 ### Changes of Crispy Doom 2.3 from Crispy Doom 2.2
 
@@ -605,7 +605,7 @@ Crispy Doom 2.3 has been released on March 4, 2015.
  * The previously selected savegame in the Load Game menu is now also pre-selected in the Save Game menu and the other way round.
  * The `braintargets` limit has been removed. It was previously set to `32` and broke e.g. Speed of Doom's MAP30 which has `40 braintargets`.
 
-Crispy Doom 2.3 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/622653dde922a486a056b63d37dc6d7d6f26f3a4 `7d6f26f3a4`].
+Crispy Doom 2.3 has merged all changes to the Chocolate Doom master branch up to commit [`7d6f26f3a4`](https://github.com/chocolate-doom/chocolate-doom/commit/622653dde922a486a056b63d37dc6d7d6f26f3a4).
 
 ### Changes of Crispy Doom 2.2 from Crispy Doom 2.1
 
@@ -647,7 +647,7 @@ Crispy Doom 2.2 has been released on January 2, 2015.
  * A crash in maps with a cube spitter but without spawn spots (e.g. MAP04 in DV.WAD) has been fixed.
  * A crash during map transitions has been fixed if a PWAD contains a stray MAP33 lump (e.g. INTIME.WAD). MAP33 is now only considered a regular map if the CWILV32 lump is also present.
 
-Crispy Doom 2.2 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/80bf45c902f78e3cd0212938ee176a3c6f436997 `3c6f436997`].
+Crispy Doom 2.2 has merged all changes to the Chocolate Doom master branch up to commit [`3c6f436997`](https://github.com/chocolate-doom/chocolate-doom/commit/80bf45c902f78e3cd0212938ee176a3c6f436997).
 
 ### Changes of Crispy Doom 2.1 from Crispy Doom 2.0
 
@@ -679,7 +679,7 @@ Further changes that have accumulated in the short time frame include:
  * During demo playback, a thin (2 px) bar indicating demo progress is now printed at the bottom of the screen (similar to PrBoom+).
  * A warning will be printed when loading a level if it contains unknown linedef types (i.e. line->special > 141), e.g. Boom linedefs or generalized linedef types.
 
-Crispy Doom 2.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/66b295d461789f204d19b7181b1a11804a666728 `804a666728`].
+Crispy Doom 2.1 has merged all changes to the Chocolate Doom master branch up to commit [`804a666728`](https://github.com/chocolate-doom/chocolate-doom/commit/66b295d461789f204d19b7181b1a11804a666728).
 
 ### Changes of Crispy Doom 2.0 from Crispy Doom 1.5
 
@@ -776,7 +776,7 @@ This is a major Crispy Doom release, because it has merged the Chocolate Doom 2.
  * Holding the ESC key no longer causes the menu to repeatedly flicker on and off. Thanks joe-ilya for reporting the issue.
  * Upon map initialization, unknown map things (e.g. players 5 to 8 starts) are now ignored and will not lead to crashes anymore.
 
-Crispy Doom 2.0 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/76b6d1a239ddda25a8645ac0e94d45884b71fa5a `76b6d1a239`].
+Crispy Doom 2.0 has merged all changes to the Chocolate Doom master branch up to commit [`76b6d1a239`](https://github.com/chocolate-doom/chocolate-doom/commit/76b6d1a239ddda25a8645ac0e94d45884b71fa5a).
 
 ### Changes of Crispy Doom 1.5 from Crispy Doom 1.4
 
@@ -839,7 +839,7 @@ Crispy Doom 1.5 "Supernova" has been released on August 18, 2014.
  * The state of the "always run" toggle (introduced in Crispy Doom 1.3) after loading and saving a game has been fixed. *Enabling "always run" makes the `joybspeed` variable greater than the size of the array which holds the button states, which caused an out-of-bounds read in the part of the expression that determines whether `speed` should be `true`.* Thanks to clarry of the doomworld forums for the bug report and the patch!
  * If things are stuck together vertically because of moving sectors, they are now allowed to move further apart. The fix for this bug has been taken from Doom Retro.
 
-Crispy Doom 1.5 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/97f1de66497c1071ac138e0c63152267b9d2978f `97f1de6649`].
+Crispy Doom 1.5 has merged all changes to the Chocolate Doom master branch up to commit [`97f1de6649`](https://github.com/chocolate-doom/chocolate-doom/commit/97f1de66497c1071ac138e0c63152267b9d2978f).
 
 ### Changes of Crispy Doom 1.4 from Crispy Doom 1.3
 
@@ -877,13 +877,13 @@ Crispy Doom 1.4 has been released on June 12, 2014.
  * When using the `-warp` command line parameter for Doom 1, the episode and map numbers do not have to be separated by spaces anymore.
  * The flashing HOM indicator (introduced in Crispy Doom 1.3) has been turned into a command line option `-flashinghom` and now flashes even when the `NOCLIP` cheat is active. Without this option, though, HOMs are still drawn in black but do not flash in red anymore.
 
-Crispy Doom 1.4 and Crispy Doom 1.3 have merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/e0331a01741905ac665adce1da0fb04e86db4b05 `e0331a0174`].
+Crispy Doom 1.4 and Crispy Doom 1.3 have merged all changes to the Chocolate Doom master branch up to commit [`e0331a0174`](https://github.com/chocolate-doom/chocolate-doom/commit/e0331a01741905ac665adce1da0fb04e86db4b05).
 
 ### Changes of Crispy Doom 1.3 from Crispy Doom 1.2
 
 Crispy Doom 1.3 has been released on May 19, 2014.
 
- * Crispy Doom now has its own icon! It is is composed of the [https://www.chocolate-doom.org/wiki/images/7/77/Chocolate-logo.png Chocolate Doom icon] and a [[wikipedia:File:Potato-Chips.jpg|photo]] of potato crisps (Utz-brand, grandma's kettle-cooked style) by [https://commons.wikimedia.org/wiki/User:Evan-Amos Evan-Amos] who kindly released it into the [[wikipedia:Public_domain|public domain]].
+ * Crispy Doom now has its own icon! It is is composed of the [Chocolate Doom icon](https://www.chocolate-doom.org/wiki/images/7/77/Chocolate-logo.png) and a [photo](https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg) of potato crisps (Utz-brand, grandma's kettle-cooked style) by [Evan-Amos](https://commons.wikimedia.org/wiki/User:Evan-Amos) who kindly released it into the [public domain](https://en.wikipedia.org/wiki/en:public_domain).
 
 **New features**
 
@@ -920,7 +920,7 @@ Crispy Doom 1.3 has been released on May 19, 2014.
 
  * Due to popular demand, the non-Doom games that are part of Chocolate Doom have now been added back into the release. However, they have not seen any development since the Crispy Doom 1.0 release and are strictly **unsupported**. Feature requests are accepted if accompanied by patches. ;-)
 
-Crispy Doom 1.4 and Crispy Doom 1.3 have merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/e0331a01741905ac665adce1da0fb04e86db4b05 `e0331a0174`].
+Crispy Doom 1.4 and Crispy Doom 1.3 have merged all changes to the Chocolate Doom master branch up to commit [`e0331a0174`](https://github.com/chocolate-doom/chocolate-doom/commit/e0331a01741905ac665adce1da0fb04e86db4b05).
 
 ### Changes of Crispy Doom 1.2 from Crispy Doom 1.1
 
@@ -940,7 +940,7 @@ It is mostly a bug fix release to fix the jerky mouse look in Crispy Doom 1.1. I
  * Fix a crash when attempting to test settings from *crispy-doom-setup*, merged from Chocolate Doom.
  * Fix "fast doors make two closing sounds" and "fast doors reopening with wrong sound" engine bugs.
 
-Crispy Doom 1.2 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/a1b066a0eb0d2cf5d17ad68ca833fcdd21f80725 `a1b066a0eb`].
+Crispy Doom 1.2 has merged all changes to the Chocolate Doom master branch up to commit [`a1b066a0eb`(https://github.com/chocolate-doom/chocolate-doom/commit/a1b066a0eb0d2cf5d17ad68ca833fcdd21f80725).
 
 ### Changes of Crispy Doom 1.1 from Crispy Doom 1.0
 
@@ -951,7 +951,7 @@ Crispy Doom 1.1 has been released on April 5, 2014.
  * **Minimal HUD:** When the view size is increased one step beyond fullscreen, a minimal HUD is displayed which only shows the numbers of the status bar without its background.
  * **Colored Patches and Sprites:** Color translation lookup tables have been ported over from Boom 2.02. They can be used to (optionally) colorize the numbers on the status bar, the HUD font and also the blood of certain monsters.
    * **Colored Status Bar Number:** The numbers displayed in the status bar or the minimal HUD can get colorized depending on their value. If enabled, health is colored red, yellow, green or blue for values up to 25%, 50%, 100% and above 100% respectively. Ammo is colored red, yellow and green for values up to 25%, 50%, 100% of the *initial* maximum ammo, respectively. Excess ammo, that can only be carried when a backpack has been found, gets colored blue. Armor is colored green or blue depending on the type of armor the player currently wears, red means no armor. Colored numbers in the status bar can be enabled in the *crispy-doom-setup* tool and are disabled by default.
-   * **Colored Blood:** Blood is now colored depending on the monster class. Spectres and invisible players will now bleed spectre blood, Lost Souls will now bleed Puffs (*since spawning Puffs demands the RNG differently than spawning Blood, this feature is only enabled in single player games*), Cacodemons bleed blue blood and Hell Knights and Barons of Hell bleed green blood. *This feature required pointing the `target` field of the blood `mobj_t struct` to the monster `mobj_t struct` and furthermore the addition of another field to the `vissprite_t struct` to keep track of the object that a sprite belongs to. This is considered [https://www.doomworld.com/vb/post/1254800 harmless], though).
+   * **Colored Blood:** Blood is now colored depending on the monster class. Spectres and invisible players will now bleed spectre blood, Lost Souls will now bleed Puffs (*since spawning Puffs demands the RNG differently than spawning Blood, this feature is only enabled in single player games*), Cacodemons bleed blue blood and Hell Knights and Barons of Hell bleed green blood. *This feature required pointing the `target` field of the blood `mobj_t struct` to the monster `mobj_t struct` and furthermore the addition of another field to the `vissprite_t struct` to keep track of the object that a sprite belongs to. This is considered [harmless](https://www.doomworld.com/vb/post/1254800), though).
  * **Translucency:** Translucency support has been ported over from Boom 2.02. As in Boom, the nececssary color tinting lookup table is created once at startup and then cached on the hard disk for subsequent uses, alternatively it can be supplied as a lump or in a PWAD file. The same objects as in Boom 2.02 have been tagged as translucent in `mobjinfo[]`. Additionally, rocket and barrel explosions, Lost Soul and Pain Elemental explosions, and the explosions of the Boss Brain (Icon of Sin) have been tagged translucent. Also, if a monster gets resurrected by an Arch Vile from a pool of blood and turns into a "[[doom:Ghost_monster|ghost monster]]" it will rise from the dead as translucent. Translucency can generally be enabled in the *crispy-doom-setup* tool and is disabled by default.
  * **Shaded Menus:** The background is shaded when a menu is active or when the game is paused. Furthermore, menu entries that currently make no sense, e.g. *Save Game* or *End Game* when no game is active, are shaded. Also, empty savegame slots are shaded in the *Load Game* menu.
 
@@ -1002,7 +1002,7 @@ Crispy Doom now comes with its own dedicated setup tool called *crispy-doom-setu
 
 The non-Doom games that are part of Chocolate Doom have fallen behind in terms of development and haven't seen any significant changes since Crispy Doom 1.0. Thus, only Doom is included in the 1.1 release and will be from now on.
 
-Crispy Doom 1.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/a80aa343a53c3dd3db2434a52d70de72ec4df955 `a80aa343a5`].
+Crispy Doom 1.1 has merged all changes to the Chocolate Doom master branch up to commit [`a80aa343a5`](https://github.com/chocolate-doom/chocolate-doom/commit/a80aa343a53c3dd3db2434a52d70de72ec4df955).
 
 ### Changes of Crispy Doom 1.0 from Chocolate Doom 2.0.0
 
@@ -1014,30 +1014,30 @@ Crispy Doom 1.0 has been released on March 10, 2014.
  * Additionally, in Crispy Doom, the *Graphic Detail: Low* mode has been modified to halve the display resolution also in the vertical direction (unlike Vanilla and Chocolate Doom, which only halve the resolution in the horizontal direction in this mode). As a result, in Crispy Doom in *Graphic Resolution: Low* mode the screen is rendered **exactly** identical to Chocolate Doom in *Graphic Resolution: High* mode.
  * An additional *mode_squash_1p5x* video mode has been introduced which stretches the screen by factor 1.25 horizontally and by factor 1.5 vertically. This results in a 800x600 display resolution to provide for a intermediate resolution suitable for vintage monitors.
 
-Due to the increased display resolution, the supported video modes differ from Chocolate Doom. The following table gives an overview over the available video modes in Crispy Doom 1.0 and Chocolate Doom 2.0.0. A red backgrond color means that a video mode has been disabled in fullscreen mode for quality concerns. Additionally, all video modes that would result in a display resolution exceeding [[wikipedia:WUXGA|WUXGA]] (1920x1200) have been disabled in Crispy Doom.
+Due to the increased display resolution, the supported video modes differ from Chocolate Doom. The following table gives an overview over the available video modes in Crispy Doom 1.0 and Chocolate Doom 2.0.0. A struck through video mode has been disabled in fullscreen mode for quality concerns. Additionally, all video modes that would result in a display resolution exceeding [WUXGA](https://en.wikipedia.org/wiki/Graphics_display_resolution#WUXGA_(1920%C3%971200)) (1920x1200) have been disabled in Crispy Doom.
 
 Video Mode | Chocolate Doom 2.0.0 | Crispy Doom 1.0
 :---|---:|---:
-mode_scale_1x    | **320x200**   | **640x400**
-mode_scale_2x    | **640x400**   | **1280x800**
-mode_scale_3x    | **960x600**   | **1920x1200**
-mode_scale_4x    | **1280x800**  | 2560x1600
-mode_scale_5x    | **1600x1000** | 3200x2000
-mode_stretch_1x  | 320x240       | **640x480**
-mode_stretch_2x  | **640x480**   | **1280x960**
-mode_stretch_3x  | **960x720**   | 1920x1440
-mode_stretch_4x  | **1280x960**  | 2560x1920
-mode_stretch_5x  | **1600x1200** | 3200x2400
-mode_squash_1x   | 256x200       | 512x400
-mode_squash_1p5x |               | **800x600**
-mode_squash_2x   | 512x400       | **1024x800**
-mode_squash_3x   | **800x600**   | **1600x1200**
-mode_squash_4x   | **1024x800**  | 2048x1600
-mode_squash_5x   | **1280x1000** | 2560x2000
+mode_scale_1x    | **320x200**     | **640x400**
+mode_scale_2x    | **640x400**     | **1280x800**
+mode_scale_3x    | **960x600**     | **1920x1200**
+mode_scale_4x    | **1280x800**    | ~~**2560x1600**~~
+mode_scale_5x    | **1600x1000**   | ~~**3200x2000**~~
+mode_stretch_1x  | ~~**320x240**~~ | **640x480**
+mode_stretch_2x  | **640x480**     | **1280x960**
+mode_stretch_3x  | **960x720**     | ~~**1920x1440**~~
+mode_stretch_4x  | **1280x960**    | ~~**2560x1920**~~
+mode_stretch_5x  | **1600x1200**   | ~~**3200x2400**~~
+mode_squash_1x   | ~~**256x200**~~ | ~~**512x400**~~
+mode_squash_1p5x |                 | **800x600**
+mode_squash_2x   | ~~**512x400**~~ | **1024x800**
+mode_squash_3x   | **800x600**     | **1600x1200**
+mode_squash_4x   | **1024x800**    | ~~**2048x1600**~~
+mode_squash_5x   | **1280x1000**   | ~~**2560x2000**~~
 
 **Raised Limits**
 
-The static engine limits in all four games have been raised in line with [http://prboom-plus.sourceforge.net/doom-plus.features.html Doom+]. For the four included games this results in the following limits:
+The static engine limits in all four games have been raised in line with [Doom+](http://prboom-plus.sourceforge.net/doom-plus.features.html). For the four included games this results in the following limits:
 
 Limit | Chocolate Doom 2.0.0 | Chocolate Heretic 2.0.0 | Chocolate Hexen 2.0.0 | Chocolate Strife 2.0.0 | Crispy Doom 1.0 | Crispy Heretic 1.0 | Crispy Hexen 1.0 | Crispy Strife 1.0
 :---|---:|---:|---:|---:|---:|---:|---:|---:
@@ -1075,25 +1075,4 @@ If either "No Rest For The Living" is selected from the New Game menu or if the 
 
 Please note that all of the above changes do **only** apply for the `doom2.wad` IWAD file from the BFG Edition; they do **not** apply for the regular `doom2.wad` IWAD file. Consequently, it is still possible to play the `nerve.wad` PWAD file as a regular PWAD without special treatment if loaded alongside the regular `doom2.wad` IWAD file.
 
-Crispy Doom 1.0 is based on Chocolate Doom 2.0.0 with merged changes from the GIT master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/ecf457ddcbf481b451f37474b057a06e7d843b66 `ecf457ddcb`].
-
-### Versioning
-
- * Crispy Doom 4.3 and 4.2 have merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/83a71dd850fb02e571e2b5117f234395f8869a11 `83a71dd8`].
- * Crispy Doom 4.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/429fa571c476bf8ffb8aa9994e63db0ef79efe23 `429fa571`].
- * Crispy Doom 4.0 is based on Chocolate Doom 2.3.0 and has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/9a257cdf78ee4fa7d3de5bbb5be3ca733b06077f `9a257cdf78`].
- * Crispy Doom 3.5 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/5d3c0e0a824abd076bacffcfd01a6df5765435fe `5d3c0e0a82`].
- * Crispy Doom 3.4 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/010e52f99e74a6f85a808f3c79504d96841e2e11 `010e52f99e`].
- * Crispy Doom 3.3 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/4077f339e7a70fea357b047d8b6fd722b00f283b `4077f339e7`].
- * Crispy Doom 3.2 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/2efd8ce2217cfbb81b9b5532228febfe32800392 `fe32800392`].
- * Crispy Doom 3.1 is based on Chocolate Doom 2.2.1 and has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/ff61aa8695321e21b349583b4b43f19084d870c4 `9084d870c4`].
- * Crispy Doom 3.0 is based on Chocolate Doom 2.2.0 and has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/b81ba59d6649794cfba735d1ffa0e9458a6ee486 `b81ba59d66`].
- * Crispy Doom 2.3 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/622653dde922a486a056b63d37dc6d7d6f26f3a4 `7d6f26f3a4`].
- * Crispy Doom 2.2 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/80bf45c902f78e3cd0212938ee176a3c6f436997 `3c6f436997`].
- * Crispy Doom 2.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/66b295d461789f204d19b7181b1a11804a666728 `804a666728`].
- * Crispy Doom 2.0 is based on Chocolate Doom 2.1.0 and has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/76b6d1a239ddda25a8645ac0e94d45884b71fa5a `76b6d1a239`].
- * Crispy Doom 1.5 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/97f1de66497c1071ac138e0c63152267b9d2978f `97f1de6649`].
- * Crispy Doom 1.3 and Crispy Doom 1.4 both have merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/e0331a01741905ac665adce1da0fb04e86db4b05 `e0331a0174`].
- * Crispy Doom 1.2 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/a1b066a0eb0d2cf5d17ad68ca833fcdd21f80725 `a1b066a0eb`].
- * Crispy Doom 1.1 has merged all changes to the Chocolate Doom master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/a80aa343a53c3dd3db2434a52d70de72ec4df955 `a80aa343a5`].
- * Crispy Doom 1.0 is based on Chocolate Doom 2.0.0 with merged changes from the GIT master branch up to commit [https://github.com/chocolate-doom/chocolate-doom/commit/ecf457ddcbf481b451f37474b057a06e7d843b66 `ecf457ddcb`].
+Crispy Doom 1.0 is based on Chocolate Doom 2.0.0 with merged changes from the GIT master branch up to commit [`ecf457ddcb`](https://github.com/chocolate-doom/chocolate-doom/commit/ecf457ddcbf481b451f37474b057a06e7d843b66).
