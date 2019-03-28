@@ -18,3 +18,5 @@
  * **I have problems downloading, extracting or executing the binary Windows releases.**
 
    Do you happen to have Avast installed? It erroneously claims our releases to be infected and blocks them from any reasonable action. If you want to be 100% sure, you may want to check our releases with an online malware detection tool like e.g. [VirusTotal](https://www.virustotal.com/#/home/upload).
+
+   Furthermore, please make sure to start Crispy Doom from a directory to which you are allowed to write, else it will be impossible to create the configuration files.
