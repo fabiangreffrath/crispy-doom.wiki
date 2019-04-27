@@ -4,13 +4,29 @@ Crispy Doom provides many optional features. Most if them are disabled by defaul
 
 ## Rendering
 
-These options affect the rendering of the frame buffer to the game window.
+These options affect the rendering of the internal frame buffer to the game window.
 
 * High Resolution Rendering
+
+  Increase the internal frame buffer's rendering resolution from Doom's original 320x200 to 640x400 pixels (default: on).
+
 * Uncapped Framerate
+
+  Update the frame buffer to the game window as soon as possible and interpolate between frames, instead of updating at Doom's original fixed rate of 35 FPS (default: off).
+
 * Enable VSync
+
+  Synchronize the updating of the frame buffer with the screen's own vertical refresh rate (default: on).
+
 * Smooth Pixel Scaling
+
+  Upscale the frame buffer to the game window's resolution by means of linear interpolation (default: on).
+
 * Force Aspect Ratio
+
+  * 4:3: Force the aspect ratio for the game window to match Doom's intended 4:3 ratio.
+  * 16:10: Force the aspect ratio for the game window to match the original frame buffer's 16:10 ratio.
+  * off: Allow any aspect ratio for the game window.
 
 ## Visual
 
