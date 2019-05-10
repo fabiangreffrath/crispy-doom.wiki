@@ -24,7 +24,7 @@ These options affect the rendering of the internal frame buffer to the game wind
 
 * Force Aspect Ratio
 
-  * 4:3: Force the aspect ratio for the game window to match Doom's intended 4:3 ratio.
+  * 4:3: Force the aspect ratio for the game window to match Doom's intended 4:3 ratio (default).
   * 16:10: Force the aspect ratio for the game window to match the original frame buffer's 16:10 ratio.
   * off: Allow any aspect ratio for the game window.
 
@@ -83,9 +83,23 @@ These options change the appearance of the "crosshair" aiming aid.
 These features change the game physics. **They are forcefully disabled during demo recording and playback as well as network games.**
 
 * Vertical Aiming
+
+  * Autoaim: Help the player aiming by guiding the shot trajectory towards monsters, as in Vanilla Doom (default).
+  * Direct: Aim the shot trajectory exactly into the player's looking direction.
+  * Both: As above, but enable "Autoaim" if a shot would miss a monster otherwise.
+
 * Allow Jumping
+
+  * Allow the player to jump (usually bound to the <kbd>/</kbd> key) either "high", as in Hexen, or "low", as in Strife (default: off).
+
 * Walk over/under Monsters
+
+  * Allow the player to walk across monsters' heads or beneath flying monsters (default: off).
+
 * Weapon Recoil Thrust
+
+  * Apply some reverse horizontal momentum to the player when shooting a weapon (default: off).
+
 
 ## Demos
 
@@ -93,12 +107,12 @@ These features provide some additional information when recording or playing bac
 
 * Show Demo Timer
 
-  Show a small timer widget in the upper right corner of the screen during demo recording and/or playback.
+  Show a small timer widget in the upper right corner of the screen during demo recording and/or playback (default: off).
 
 * Playback Timer Direction
 
-  When the Demo Timer widget is enabled during demo playback, decide whether it counts up the elapsed time since the demo started or the remaining time until it ends.
+  If the "Demo Timer" widget is enabled during demo playback, decide whether it counts up the elapsed time since the demo started or the remaining time until it ends (default: off).
 
 * Show Demo Progress Bar
 
-  Show a black/white progress bar at the bottom of the screen that fills up from left to right during demo playback.
+  Show a black/white progress bar at the bottom of the screen that fills up from left to right during demo playback (default: off).
