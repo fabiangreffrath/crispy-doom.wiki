@@ -92,5 +92,13 @@ These features change the game physics. **They are forcefully disabled during de
 These features provide some additional information when recording or playing back demos.
 
 * Show Demo Timer
+
+  Show a small timer widget in the upper right corner of the screen during demo recording and/or playback.
+
 * Playback Timer Direction
+
+  When the Demo Timer widget is enabled during demo playback, decide whether it counts up the elapsed time since the demo started or the remaining time until it ends.
+
 * Show Demo Progress Bar
+
+  Show a black/white progress bar at the bottom of the screen that fills up from left to right during demo playback.
