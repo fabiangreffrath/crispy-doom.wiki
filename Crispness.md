@@ -60,9 +60,9 @@ These options change how sound effects are played back.
 These features help with navigation within the maps.
 
 * Extended Automap colors: more diverse and convenient automap color scheme.
-* Show Level Stats: kills, items and secrets. This and two next info widgets can be shown always or in automap only.
+* Show Level Stats: kills, items and secrets. This and next info widgets can be shown always or in automap only.
 * Show Level Time
-* Show Player Coords
+* Show Player Coords: possible in automap only to prevent cheating while speedrunning.
 * Show Revealed Secrets: report whenever a secret is revealed with or without the count of revealed secrets compared to their total number in the map. 
 
 ## Tactical
