@@ -39,51 +39,164 @@ These options affect the rendering of the internal frame buffer to the game wind
 
 These features change the visual appearance of the game.
 
-* Colorize HUD Elements: colorization of status bar digits and/or HUD messages.
-* Enable Translucency: translucent items and/or projectiles.
-* Smooth Diminishing Lighting: smoother (32-level instead of Vanilla 16) diminishing of light level with distance from the player.
-* Apply Brightmaps to: walls and/or items.
-* Colored Blood and Corpses: colorize the blood+crushed corpses for certain monsters and marine corpses.
-* Randomly Mirrored Corpses: horizontally mirror the corpses randomly. 
+* Colorize HUD Elements
+
+  * Status bar: apply the value-based color scheme to status bar digits.
+  * HUD Texts: same for the HUD messages (e.g. picked up a BLUE keycard).
+  * Both
+  * Off: disabled (default).
+  
+* Enable Translucency
+
+  * Items: health potions, powerup spheres, etc.
+  * Projectiles: monsters' fireballs.
+  * Both
+  * Off: disabled (default)
+  
+* Smooth Diminishing Lighting
+  
+  Smoother (32-level instead of default Vanilla 16) diminishing of light level with distance from the player.
+
+* Apply Brightmaps to
+
+  * Walls: wall textures.
+  * Items: armor bonuses, explosive barrels, etc.
+  * Both
+  * None (default)
+  
+* Colored Blood and Corpses
+
+  Colorize the blood+crushed corpses for certain monsters and marine corpses (default: off).
+
+* Randomly Mirrored Corpses
+
+  Horizontally mirror the corpses randomly (default: off). 
 
 ## Audible
 
 These options change how sound effects are played back.
 
-* Play sounds in full length: play e.g. chainsaw start sound without interruption by e.g. its idle sound.
-* Misc. Sound Fixes: small sound fixes for situations like using switches/doors repeatedly, etc.
-* Sound Channels: number of SFX sounds that can be played simultaneously, 16 or 32 instead of Vanilla 8.
+* Play sounds in full length
+
+  Play e.g. chainsaw start sound without interruption by e.g. its idle sound (default: off).
+
+* Misc. Sound Fixes
+
+  Small sound fixes for situations like using switches/doors repeatedly, etc.  (default: on)
+
+* Sound Channels
+
+  Number of sound effects that can be played simultaneously.
+
+  * 8 (Vanilla, default)
+  * 16
+  * 32
+
 * Mono SFX
+
+  Play SFX in mono (default: off).
 
 ## Navigational
 
 These features help with navigation within the maps.
 
-* Extended Automap colors: more diverse and convenient automap color scheme.
-* Show Level Stats: kills, items and secrets. This and next info widgets can be shown always or in automap only.
+* Extended Automap colors
+
+  More diverse and convenient automap color scheme (default: on).
+  
+* Show Level Stats
+
+  Show kills, items and secrets
+  
+  * Always
+  * In automap
+  * Never (default)
+  
 * Show Level Time
-* Show Player Coords: possible in automap only to prevent cheating while speedrunning.
-* Show Revealed Secrets: report whenever a secret is revealed with or without the count of revealed secrets compared to their total number in the map. 
+
+  Show time that has ticked away since the level started
+  
+  * Always
+  * In automap
+  * Never (default)
+  
+* Show Player Coords
+
+  Show the player's X, Y coordinates and horizontal view angle
+
+  * In automap (no "Always" option as there would be cheating while speedrunning)
+  * Never (default)
+
+* Show Revealed Secrets
+
+  Report whenever a secret is revealed
+  
+  * On: "A secret is revealed!" message in golden text in the center of the screen.
+  * Count: "Secret M of N revealed!" message, where N is the total number of secrets in the map.
+  * Off (default)
 
 ## Tactical
 
 These features provide some tactical advantage by adding to the realism of the game.
 
-* Allow Free Look: allow looking up/down with keyboard buttons or mouse movement with Mouse Look button held, Spring - for look angle returning to horizontal on key/mouse look button release, Lock - for look angle staying if the key/mouse look button is released.
-* Permanent Mouse Look: allow looking up/down with mouse movement without having to hold mouse look button.
-* Negative Player Health: not limit the player's health with 0 from below, allowing to estimate the damage that the mortal hit did to the player.
-* Weapon Attack Alignment: on attacking, perform alignment of the weapon sprite respective to the screen center - horizontal, former + vertical as close as possible (centered), or let the weapon bob (as it does while the player is walking/running) with full or half amplitude. 
-* Weapon Recoil Pitch: on firing, bob the weapon up and the player's view with it (returning in a fraction of a second and due to that, not affecting aim).
-* Squat weapon down on impact: squat the player's weapon sprite slightly down on falling from heights.
+* Allow Free Look
+
+  Allow looking up/down with keyboard buttons or mouse movement with Mouse Look button held.
+  * Spring - for look angle returning to horizontal on key/mouse look button release.
+  * Lock - for look angle staying if the key/mouse look button is released.
+  * Off (default)
+  
+* Permanent Mouse Look
+
+  Allow looking up/down with mouse movement without having to hold mouse look button.
+  
+* Negative Player Health
+
+  Not limit the player's health with 0 from below, allowing to estimate the damage that the mortal hit did to the player.
+
+* Weapon Attack Alignment
+
+  On attacking, perform alignment of the weapon sprite respective to the screen center.
+  
+  * Horizontal
+  * Centered: former + vertical as high as possible.
+  * Bobbing: let the weapon bob as it does while the player is walking/running.
+  * Bobbing/2: same as the former but with half amplitude.
+  * Off (default): the weapon protrudes as high as possible in the horizontal position where it was on commencing fire, as in vanilla Doom. 
+  
+* Weapon Recoil Pitch
+
+  On firing, bob the weapon up and the player's view with it, returning in a fraction of a second and due to that, not affecting aim (default: off).
+  
+* Squat weapon down on impact
+
+  Squat the player's weapon sprite slightly down on falling from heights (default: off).
 
 ## Crosshair
 
 These options change the appearance of the "crosshair" aiming aid.
 
 * Draw Crosshair
+
+  Draw the crosshair aiming aid.
+
+  * Static: crosshair has constant size and is in the center of the screen.
+  * Projected: like a laser dot, becomes smaller with distance and indicates where the player's shot would hit.
+  * Off (default)
+
 * Crosshair Shape
+
+  * Cross: + (default)
+  * Chevron: ^
+  * Dot: .
+
 * Color indicates Health
-* Highlight on target: highlight crosshair with white on pointing at a monster. If enabled, happens even if a direct shot would miss but if it would hit with autoaiming enabled, regardless of Vertical Aiming setting (see below).
+
+  Base the crosshair color on the player's health value (default: off). 
+
+* Highlight on target
+
+  * Highlight crosshair with white on pointing at a monster (default: off). If enabled, happens even if a direct shot would miss but if it would hit with autoaiming enabled, regardless of Vertical Aiming setting (see below).
 
 ## Physical
 
