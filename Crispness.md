@@ -55,7 +55,7 @@ These features change the visual appearance of the game.
   
 * Smooth Diminishing Lighting
   
-  Smoother (32-level instead of default Vanilla 16) diminishing of light level with distance from the player.
+  Smoother 32-level or 16-level (default: off) darkening of the scene with distance from the player.
 
 * Apply Brightmaps to
 
@@ -132,7 +132,7 @@ These features help with navigation within the maps.
   Report whenever a secret is revealed
   
   * On: "A secret is revealed!" message in golden text in the center of the screen.
-  * Count: "Secret M of N revealed!" message, where N is the total number of secrets in the map.
+  * Count: "Secret M of N revealed!" message, N is the total number of secrets in the map.
   * Off (default)
 
 ## Tactical
@@ -148,11 +148,11 @@ These features provide some tactical advantage by adding to the realism of the g
   
 * Permanent Mouse Look
 
-  Allow looking up/down with mouse movement without having to hold mouse look button.
+  Allow looking up/down with mouse movement without having to hold mouse look button (default: off).
   
 * Negative Player Health
 
-  Not limit the player's health with 0 from below, allowing to estimate the damage that the mortal hit did to the player.
+  Player's health can go below 0 on damage that the mortal hit does to the player (default: off).
 
 * Weapon Attack Alignment
 
