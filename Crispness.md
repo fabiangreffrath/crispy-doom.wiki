@@ -145,10 +145,14 @@ These features provide some tactical advantage by adding to the realism of the g
   * Spring - for look angle returning to horizontal on key/mouse look button release.
   * Lock - for look angle staying if the key/mouse look button is released.
   * Off (default)
+
+  **Enabling this feature will cause the sky texture to become vertically stretched.**
   
 * Permanent Mouse Look
 
   Allow looking up/down with mouse movement without having to hold mouse look button (default: off).
+
+  **Enabling this feature will cause the sky texture to become vertically stretched.**
   
 * Negative Player Health
 
@@ -167,7 +171,9 @@ These features provide some tactical advantage by adding to the realism of the g
 * Weapon Recoil Pitch
 
   On firing, bob the weapon up and the player's view with it, returning in a fraction of a second and due to that, not affecting aim (default: off).
-  
+
+  **Enabling this feature will cause the sky texture to become vertically stretched.**
+
 * Squat weapon down on impact
 
   Squat the player's weapon sprite slightly down on falling from heights (default: off).
