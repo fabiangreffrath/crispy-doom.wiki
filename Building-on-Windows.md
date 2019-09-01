@@ -13,11 +13,11 @@ pacman -S mingw-w64-i686-toolchain
 ```
 4. Install some pre-requisites for the build system:
 ```
-pacman -S autoconf automake make git
+pacman -S base-devel git
 ```
 5. Install all mandatory and optional build dependencies:
 ```
 pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_mixer mingw-w64-i686-SDL2_net 
-pacman -S mingw-w64-i686-libpng mingw-w64-i686-libsamplerate mingw-w64-i686-python2-pillow
+pacman -S mingw-w64-i686-libpng mingw-w64-i686-libsamplerate mingw-w64-i686-python[23]-pillow
 ```
 At this point you should be able to clone the Crispy Doom source code repository from the GitHub project page and compile the sources.
