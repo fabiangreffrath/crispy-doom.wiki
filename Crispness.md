@@ -78,23 +78,23 @@ These options change how sound effects are played back.
 
 * Play sounds in full length
 
-  Play e.g. chainsaw start sound without interruption by e.g. its idle sound (default: off).
+  Prevent one sound effect cutting off the previous one, e.g the chainsaw's idle sound interrupting its own start-up sound. Also, continue playing a sound effect even if the corresponding thing was removed from the map, e.g. an exploding barrel or a plasma ball or rocket impacting on a wall (default: off).
 
 * Misc. Sound Fixes
 
-  Small sound fixes for situations like using switches/doors repeatedly, etc.  (default: on)
+  Miscellaneous small fixes to sound quirks considered as bug in Vanilla Doom, e.g. fast doors making two closing sounds (default: on).
 
 * Sound Channels
 
-  Number of sound effects that can be played simultaneously.
+  The number of sound effects that can be played back simultaneously.
 
-  * 8 (Vanilla, default)
-  * 16
-  * 32
+  * 8 (as in Vanilla Doom and Strife, default).
+  * 16 (as in Heretic and Hexen).
+  * 32.
 
 * Mono SFX
 
-  Play SFX in mono (default: off).
+  Play all sound effects in mono, i.e. without stereo separation (default: off). While this may limit orientation and enemy localization, it reportedly helps players who quickly feel nauseous.
 
 ## Navigational
 
@@ -102,38 +102,40 @@ These features help with navigation within the maps.
 
 * Extended Automap colors
 
-  More diverse and convenient automap color scheme (default: on).
+  Apply a more diverse and convenient color scheme to the Automap, e.g. doors and switches locked by keys are printed in their respective colors, teleports are printed in green and unrevealed secret sectors are printed in purple (default: on).
   
 * Show Level Stats
 
-  Show kills, items and secrets
+  Show Kills (K), Items (I) and Secrets (S) statistics in the top left corner of the screen (_current_/_total_).
   
-  * Always
-  * In automap
-  * Never (default)
+  * Always.
+  * In Automap.
+  * Never (default).
   
 * Show Level Time
 
-  Show time that has ticked away since the level started
+  Show the time that has ticked away since the level started in the top left corner of the screen (_MM_:_SS_).
   
-  * Always
-  * In automap
-  * Never (default)
+  * Always.
+  * In Automap.
+  * Never (default).
   
 * Show Player Coords
 
-  Show the player's X, Y coordinates and horizontal view angle
+  Show the player's _X_ and _Y_ coordinates and the horizontal view angle (_A_) in the top right corner of the screen.
 
-  * In automap (no "Always" option as there would be cheating while speedrunning)
-  * Never (default)
+  * In Automap.
+  * Never (default).
+
+  There is no "Always" option for this feature as this would be considered as cheating during demo recordings.
 
 * Show Revealed Secrets
 
-  Report whenever a secret is revealed
+  Show a centered golden message and play a sound effect whenever a secret is revealed.
   
-  * On: "A secret is revealed!" message in golden text in the center of the screen.
-  * Count: "Secret M of N revealed!" message, N is the total number of secrets in the map.
-  * Off (default)
+  * On: Show a plain "A secret is revealed!" message.
+  * Count: Show a "Secret M of N revealed!" message, where _N_ is the total number of secrets in the map.
+  * Off (default).
 
 ## Tactical
 
