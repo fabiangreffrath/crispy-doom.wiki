@@ -33,7 +33,7 @@ These options affect the rendering of the internal frame buffer to the game wind
 
   * 4:3: Force the aspect ratio for the game window to match Doom's intended 4:3 ratio (default).
   * 16:10: Force the aspect ratio for the game window to match the original frame buffer's 16:10 ratio.
-  * off: Allow any aspect ratio for the game window.
+  * Off: Allow any aspect ratio for the game window.
 
 ## Visual
 
@@ -41,36 +41,36 @@ These features change the visual appearance of the game.
 
 * Colorize HUD Elements
 
-  * Status bar: apply the value-based color scheme to status bar digits.
-  * HUD Texts: same for the HUD messages (e.g. picked up a BLUE keycard).
-  * Both
-  * Off: disabled (default).
+  * Status Bar: Colorize Status Bar widgets (i.e. Ammo, Health and Armor) by their respective value, from blue (> 100%) over green (normal) and gold (< 50%) to red (critical).
+  * HUD Texts: Highlight certain HUD messages, e.g. key pick-up messages or locked door messages, by their respective color.
+  * Both.
+  * Off: Disabled (default).
   
 * Enable Translucency
 
-  * Items: health potions, powerup spheres, etc.
-  * Projectiles: monsters' fireballs.
-  * Both
-  * Off: disabled (default)
+  * Projectiles: Render certain projectiles, e.g. plasma balls and monsters' fireballs, translucently.
+  * Items: Render certain items, e.g. teleport fog and powerup spheres, translucently.
+  * Both.
+  * Off: Disabled (default).
   
 * Smooth Diminishing Lighting
   
-  Smoother 32-level or 16-level (default: off) darkening of the scene with distance from the player.
+  Smoother diminishing lighting of the game scene with 32 light levels (instead of 16) with increasing distance from the player (default: off).
 
 * Apply Brightmaps to
 
-  * Walls: wall textures.
-  * Items: armor bonuses, explosive barrels, etc.
-  * Both
-  * None (default)
+  * Walls: Highlight certain parts of wall textures and ceiling/floor flats that resemble light sources.
+  * Items: Highlight certain parts of pick-up and weapon sprites as well as explosive barrels that resemble light sources.
+  * Both.
+  * None: Disabled (default).
   
 * Colored Blood and Corpses
 
-  Colorize the blood+crushed corpses for certain monsters and marine corpses (default: off).
+  Colorize the blood sprites and the sprites of crushed corpses for certain monsters (e.g. green for Barons of Hell and Hell Knights, blue for Cacodemons). Furthermore, render Spectres' blood sprites with the invisibility blur and turn Lost Souls' blood into puffs. Additionally, randomly colorize decorative marine corpses (default: off).
 
 * Randomly Mirrored Corpses
 
-  Horizontally mirror the corpses randomly (default: off). 
+  Randomly flip death animations and corpse sprites for certain monsters (default: off). 
 
 ## Audible
 
