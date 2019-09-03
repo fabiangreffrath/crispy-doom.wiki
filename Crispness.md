@@ -90,7 +90,7 @@ These options change how sound effects are played back.
 
   * 8 (as in Vanilla Doom and Strife, default).
   * 16 (as in Heretic and Hexen).
-  * 32.
+  * 32 .
 
 * Mono SFX
 
@@ -143,42 +143,43 @@ These features provide some tactical advantage by adding to the realism of the g
 
 * Allow Free Look
 
-  Allow looking up/down with keyboard buttons or mouse movement with Mouse Look button held.
-  * Spring - for look angle returning to horizontal on key/mouse look button release.
-  * Lock - for look angle staying if the key/mouse look button is released.
-  * Off (default)
+  Allow looking up and down either by pushing keyboard buttons (<kbd>PgDn</kbd> and <kbd>Del</kbd> by default, as in Heretic) or by vertical mouse movement while holding a dedicated mouse button.
+
+  * Spring: Center the view angle once the keyboard or mouse button is released.
+  * Lock: Keep the view angle, even after the keyboard or mouse button is released.
+  * Off (default).
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
   
 * Permanent Mouse Look
 
-  Allow looking up/down with mouse movement without having to hold mouse look button (default: off).
+  Allow looking up and down by vertical mouse movement without the need to hold a dedicated mouse button (default: off).
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
   
 * Negative Player Health
 
-  Player's health can go below 0 on damage that the mortal hit does to the player (default: off).
+  Allow the player's health to go below 0, to give an impression for the damage of the lethal hit (default: off).
 
 * Weapon Attack Alignment
 
-  On attacking, perform alignment of the weapon sprite respective to the screen center.
+  When attacking, align the weapon sprite relative to the center of the screen.
   
-  * Horizontal
-  * Centered: former + vertical as high as possible.
-  * Bobbing: let the weapon bob as it does while the player is walking/running.
-  * Bobbing/2: same as the former but with half amplitude.
-  * Off (default): the weapon protrudes as high as possible in the horizontal position where it was on commencing fire, as in vanilla Doom. 
+  * Horizontal: Center the weapon sprite horizontally, but keep its vertical position.
+  * Centered: Center the weapon sprite horizontally and move it as high as possible vertically.
+  * Bobbing: Let the weapon sprite continue to bob as it does while the player is moving.
+  * Bobbing/2: As before, but let the weapon sprite bob with half amplitude.
+  * Off: The weapon sprite's position remains unchanged when attacking, as in vanilla Doom (default).
   
 * Weapon Recoil Pitch
 
-  On firing, bob the weapon up and the player's view with it, returning in a fraction of a second and due to that, not affecting aim (default: off).
+  When firing, give an impression of the weapon pushing up by slightly changing the player's vertical view angle without impacting the trajectory (default: off).
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
 
 * Squat weapon down on impact
 
-  Squat the player's weapon sprite slightly down on falling from heights (default: off).
+  Move the weapon sprite down and up again after falling down from certain heights (default: off).
 
 ## Crosshair
 
@@ -188,23 +189,25 @@ These options change the appearance of the "crosshair" aiming aid.
 
   Draw the crosshair aiming aid.
 
-  * Static: crosshair has constant size and is in the center of the screen.
-  * Projected: like a laser dot, becomes smaller with distance and indicates where the player's shot would hit.
-  * Off (default)
+  * Static: The crosshair is drawn in the center of the screen.
+  * Projected: The crosshair is projected into the game scene, moving with the player and showing exactly where the player's shot would hit.
+  * Off (default).
 
 * Crosshair Shape
 
-  * Cross: + (default)
+  Set the shape of the crosshair.
+
+  * Cross: + (default).
   * Chevron: ^
   * Dot: .
 
 * Color indicates Health
 
-  Base the crosshair color on the player's health value (default: off). 
+  Colorize the crosshair depending on the player's health value, using the same color scheme as the Status Bar's Health widget (default: off). 
 
 * Highlight on target
 
-  * Highlight crosshair with white on pointing at a monster (default: off). If enabled, happens even if a direct shot would miss but if it would hit with autoaiming enabled, regardless of Vertical Aiming setting (see below).
+  * Highlight the crosshair if the shot would hit an enemy (default: off).
 
 ## Physical
 
