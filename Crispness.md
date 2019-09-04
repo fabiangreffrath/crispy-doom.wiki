@@ -60,7 +60,7 @@ These features change the visual appearance of the game.
 * Apply Brightmaps to
 
   * Walls: Highlight certain parts of wall textures and ceiling/floor flats that resemble light sources, e.g. switches and computer panels.
-  * Items: Highlight certain parts of pick-up and weapon sprites as well as explosive barrels that resemble light sources, status lights on weapons and ammo.
+  * Items: Highlight certain parts of pick-up and weapon sprites as well as explosive barrels that resemble light sources, e.g. status lights on weapons and ammo.
   * Both.
   * None: Disabled (default).
   
@@ -143,7 +143,7 @@ These features provide some tactical advantage by adding to the realism of the g
 
 * Allow Free Look
 
-  Allow looking up and down either by pushing keyboard buttons (usually bound to the <kbd>PgDn</kbd> and <kbd>Del</kbd> keys, as in Heretic) or by vertical mouse movement while holding a dedicated mouse button.
+  Allow looking up and down either by pushing keyboard keys (usually bound to the <kbd>PgDn</kbd> and <kbd>Del</kbd> keys, as in Heretic) or by vertical mouse movement while holding a dedicated mouse button.
 
   * Spring: Center the view angle once the key or mouse button is released.
   * Lock: Keep the view angle, even after the key or mouse button is released.
