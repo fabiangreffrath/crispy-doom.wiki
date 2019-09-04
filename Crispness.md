@@ -127,7 +127,7 @@ These features help with navigation within the maps.
   * In Automap.
   * Never (default).
 
-  There is no "Always" option for this feature as this would be considered to be cheating during demo recordings.
+  There is no "Always" option for this feature as this is considered to be cheating during demo recordings.
 
 * Show Revealed Secrets
 
@@ -159,7 +159,7 @@ These features provide some tactical advantage by adding to the realism of the g
   
 * Negative Player Health
 
-  Allow the player's health to go below 0, to give an impression of lethal hit's damage (default: off).
+  Allow the player's health to go below 0, to give an impression of the lethal hit's damage (default: off).
 
 * Weapon Attack Alignment
 
@@ -179,7 +179,7 @@ These features provide some tactical advantage by adding to the realism of the g
 
 * Squat weapon down on impact
 
-  Move the weapon sprite down and up again after falling down from certain heights to give a more realistic impression of the impact on the floor (default: off).
+  Move the weapon sprite down and up again after falling down from a certain height to give a more realistic impression of the impact on the floor (default: off).
 
 ## Crosshair
 
@@ -242,7 +242,7 @@ These features provide some additional information when recording or playing bac
 
 * Playback Timer Direction
 
-  If the "Demo Timer" widget is enabled during demo playback, decide whether it counts up the elapsed time since the demo started or the remaining time until it ends (default: off).
+  If the "Demo Timer" widget is enabled during demo playback, decide whether it counts up the elapsed time since the demo started (forward, default) or the remaining time until it ends (backward).
 
 * Show Demo Progress Bar
 
