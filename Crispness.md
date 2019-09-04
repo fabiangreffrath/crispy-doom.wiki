@@ -59,8 +59,8 @@ These features change the visual appearance of the game.
 
 * Apply Brightmaps to
 
-  * Walls: Highlight certain parts of wall textures and ceiling/floor flats that resemble light sources.
-  * Items: Highlight certain parts of pick-up and weapon sprites as well as explosive barrels that resemble light sources.
+  * Walls: Highlight certain parts of wall textures and ceiling/floor flats that resemble light sources, e.g. switches and computer panels.
+  * Items: Highlight certain parts of pick-up and weapon sprites as well as explosive barrels that resemble light sources, status lights on weapons and ammo.
   * Both.
   * None: Disabled (default).
   
