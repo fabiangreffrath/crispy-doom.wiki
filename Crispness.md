@@ -76,7 +76,7 @@ These features change the visual appearance of the game.
 
 These options change how sound effects are played back.
 
-* Play sounds in full length
+* Play Sounds in Full Length
 
   Prevent one sound effect cutting off the previous one, e.g the chainsaw's idle sound interrupting its own start-up sound. Also, continue playing a sound effect even if the corresponding thing was removed from the map, e.g. an exploding barrel or a rocket impacting on a wall (default: off).
 
@@ -100,7 +100,7 @@ These options change how sound effects are played back.
 
 These features help with navigation within the maps.
 
-* Extended Automap colors
+* Extended Automap Colors
 
   Apply a more diverse and convenient color scheme to the Automap, e.g. doors and switches locked by keys are drawn in their respective colors, teleports are drawn in green and unrevealed secret sectors are drawn in purple (default: on).
   
@@ -177,7 +177,7 @@ These features provide some tactical advantage by adding to the realism of the g
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
 
-* Squat weapon down on impact
+* Squat Weapon Down on Impact
 
   Move the weapon sprite down and up again after falling down from a certain height to give a more realistic impression of the impact on the floor (default: off).
 
@@ -201,13 +201,13 @@ These options change the appearance of the "crosshair" aiming aid.
   * Chevron: ^
   * Dot: .
 
-* Color indicates Health
+* Color Indicates Health
 
   Colorize the crosshair depending on the player's health value, using the same color scheme as the Status Bar's Health widget (default: off). 
 
-* Highlight on target
+* Highlight on Target
 
-  * Highlight the crosshair if the shot would hit an enemy (default: off).
+  Highlight the crosshair if the shot would hit an enemy (default: off).
 
 ## Physical
 
