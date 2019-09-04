@@ -42,20 +42,20 @@ These features change the visual appearance of the game.
 * Colorize HUD Elements
 
   * Status Bar: Colorize Status Bar widgets (i.e. Ammo, Health and Armor) by their respective value, from blue (> 100%) over green (normal) and gold (< 50%) to red (critical).
-  * HUD Texts: Highlight certain HUD messages, e.g. key pick-up messages or locked door messages, by their respective color.
+  * HUD Texts: Highlight specific parts of HUD messages, e.g. when trying to open a key-locked door, by their respective color. Furthermore, colorize widgets like the map name on the Automap, or level statistics and player coordinates if enabled.
   * Both.
   * Off: Disabled (default).
   
 * Enable Translucency
 
   * Projectiles: Render certain projectiles, e.g. plasma balls and monsters' fireballs, translucently.
-  * Items: Render certain items, e.g. teleport fog and powerup spheres, translucently.
+  * Items: Render certain items, e.g. power-up spheres and teleport fog, translucently.
   * Both.
   * Off: Disabled (default).
   
 * Smooth Diminishing Lighting
   
-  Smoother diminishing lighting of the game scene with 32 light levels (instead of 16) with increasing distance from the player (default: off).
+  Apply smoother diminishing lighting of the game scene with increasing distance from the player by using 32 light levels instead of 16 (default: off).
 
 * Apply Brightmaps to
 
@@ -70,7 +70,7 @@ These features change the visual appearance of the game.
 
 * Randomly Mirrored Corpses
 
-  Randomly flip death animations and corpse sprites for certain monsters (default: off). 
+  Randomly flip death animations and corpse sprites for certain monsters as well as decorative marine corpses (default: off). 
 
 ## Audible
 
@@ -78,11 +78,11 @@ These options change how sound effects are played back.
 
 * Play sounds in full length
 
-  Prevent one sound effect cutting off the previous one, e.g the chainsaw's idle sound interrupting its own start-up sound. Also, continue playing a sound effect even if the corresponding thing was removed from the map, e.g. an exploding barrel or a plasma ball or rocket impacting on a wall (default: off).
+  Prevent one sound effect cutting off the previous one, e.g the chainsaw's idle sound interrupting its own start-up sound. Also, continue playing a sound effect even if the corresponding thing was removed from the map, e.g. an exploding barrel or a rocket impacting on a wall (default: off).
 
 * Misc. Sound Fixes
 
-  Miscellaneous small fixes to sound quirks considered as bug in Vanilla Doom, e.g. fast doors making two closing sounds (default: on).
+  Miscellaneous small fixes to sound quirks considered to be bugs in Vanilla Doom, e.g. fast doors making two closing sounds (default: on).
 
 * Sound Channels
 
@@ -102,11 +102,11 @@ These features help with navigation within the maps.
 
 * Extended Automap colors
 
-  Apply a more diverse and convenient color scheme to the Automap, e.g. doors and switches locked by keys are printed in their respective colors, teleports are printed in green and unrevealed secret sectors are printed in purple (default: on).
+  Apply a more diverse and convenient color scheme to the Automap, e.g. doors and switches locked by keys are drawn in their respective colors, teleports are drawn in green and unrevealed secret sectors are drawn in purple (default: on).
   
 * Show Level Stats
 
-  Show Kills (K), Items (I) and Secrets (S) statistics in the top left corner of the screen (_current_/_total_).
+  Show Kills (K), Items (I) and Secrets (S) statistics in the top left corner of the screen (current/total).
   
   * Always.
   * In Automap.
@@ -114,7 +114,7 @@ These features help with navigation within the maps.
   
 * Show Level Time
 
-  Show the time that has ticked away since the level started in the top left corner of the screen (_MM_:_SS_).
+  Show the time that has ticked away since the level started in the top left corner of the screen (MM:SS).
   
   * Always.
   * In Automap.
@@ -122,19 +122,19 @@ These features help with navigation within the maps.
   
 * Show Player Coords
 
-  Show the player's _X_ and _Y_ coordinates and the horizontal view angle (_A_) in the top right corner of the screen.
+  Show the player's X and Y coordinates and the horizontal view angle (A) in the top right corner of the screen.
 
   * In Automap.
   * Never (default).
 
-  There is no "Always" option for this feature as this would be considered as cheating during demo recordings.
+  There is no "Always" option for this feature as this would be considered to be cheating during demo recordings.
 
 * Show Revealed Secrets
 
   Show a centered golden message and play a sound effect whenever a secret is revealed.
   
   * On: Show a plain "A secret is revealed!" message.
-  * Count: Show a "Secret M of N revealed!" message, where _N_ is the total number of secrets in the map.
+  * Count: Show a "Secret M of N revealed!" message, where N is the total number of secrets in the map.
   * Off (default).
 
 ## Tactical
@@ -143,43 +143,43 @@ These features provide some tactical advantage by adding to the realism of the g
 
 * Allow Free Look
 
-  Allow looking up and down either by pushing keyboard buttons (<kbd>PgDn</kbd> and <kbd>Del</kbd> by default, as in Heretic) or by vertical mouse movement while holding a dedicated mouse button.
+  Allow looking up and down either by pushing keyboard buttons (usually bound to the <kbd>PgDn</kbd> and <kbd>Del</kbd> keys, as in Heretic) or by vertical mouse movement while holding a dedicated mouse button.
 
-  * Spring: Center the view angle once the keyboard or mouse button is released.
-  * Lock: Keep the view angle, even after the keyboard or mouse button is released.
+  * Spring: Center the view angle once the key or mouse button is released.
+  * Lock: Keep the view angle, even after the key or mouse button is released.
   * Off (default).
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
   
 * Permanent Mouse Look
 
-  Allow looking up and down by vertical mouse movement without the need to hold a dedicated mouse button (default: off).
+  Allow looking up and down by vertical mouse movement without the need to hold a dedicated key or mouse button (default: off).
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
   
 * Negative Player Health
 
-  Allow the player's health to go below 0, to give an impression for the damage of the lethal hit (default: off).
+  Allow the player's health to go below 0, to give an impression of lethal hit's damage (default: off).
 
 * Weapon Attack Alignment
 
   When attacking, align the weapon sprite relative to the center of the screen.
   
   * Horizontal: Center the weapon sprite horizontally, but keep its vertical position.
-  * Centered: Center the weapon sprite horizontally and move it as high as possible vertically.
+  * Centered: Center the weapon sprite horizontally and move it up as high as possible.
   * Bobbing: Let the weapon sprite continue to bob as it does while the player is moving.
   * Bobbing/2: As before, but let the weapon sprite bob with half amplitude.
   * Off: The weapon sprite's position remains unchanged when attacking, as in vanilla Doom (default).
   
 * Weapon Recoil Pitch
 
-  When firing, give an impression of the weapon pushing up by slightly changing the player's vertical view angle without impacting the trajectory (default: off).
+  When firing, give an impression of the weapon pushing up by slightly changing the player's vertical view angle without affecting the trajectory (default: off).
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
 
 * Squat weapon down on impact
 
-  Move the weapon sprite down and up again after falling down from certain heights (default: off).
+  Move the weapon sprite down and up again after falling down from certain heights to give a more realistic impression of the impact on the floor (default: off).
 
 ## Crosshair
 
