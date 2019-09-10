@@ -10,7 +10,7 @@
     * In recent releases of the SDL library, the default SDL audio backend on Windows has been changed to "WASAPI", which reportedly causes some problems for some Windows users. However, it is still possible to explicitly change the audio backend back to "directsound" by [setting the "SDL_AUDIODRIVER" environment variable](https://wiki.libsdl.org/FAQUsingSDL#Win32-1).
     * Please try to locate the ["Advanced" tab in the "Speaker Properties" window](https://superuser.com/questions/698522/how-should-i-decide-on-a-default-audio-format) for your sound hardware and change the default format to something like "CD quality".
     * It may help to disable SFX resampling by setting the `use_libsamplerate` key to `0` in `crispy-doom.cfg`.
-    * It may help to update your sound card driver to a version that functions properly with SDL's new WASAPI backend.
+    * It may help to update your sound card driver to a version that functions properly with the new Windows Audio Session API ("WASAPI") which SDL (>= 2.0.6) uses as its default backend.
 
  * **The music volume slider also changes the SFX volume.**
  
