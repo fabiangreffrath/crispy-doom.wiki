@@ -7,13 +7,13 @@ pacman -Sy
 pacman -Suu
 pacman -Scc
 ```
-3. Install the **entire** 32-bit compiler toolchain:
-```
-pacman -S mingw-w64-i686-toolchain
-```
-4. Install some pre-requisites for the build system:
+3. Install some pre-requisites for the build system:
 ```
 pacman -S base-devel git
+```
+4. Install the **entire** 32-bit compiler toolchain:
+```
+pacman -S mingw-w64-i686-toolchain
 ```
 5. Install all mandatory and optional build dependencies:
 ```
