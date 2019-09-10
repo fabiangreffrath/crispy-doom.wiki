@@ -1,7 +1,7 @@
 The recommended way to build Crispy Doom on Windows is to use the MinGW-w64 compiler in an [MSYS2](https://www.msys2.org/) environment. Follow these steps for compiling 32-bit binaries with GCC (some steps may differ for other build targets, e.g. 64-bit GCC or Clang):
 
 1. Download and install [MSYS2](https://www.msys2.org/).
-2. Open the MinGW32 environment and update the package list:
+2. Open the **MSYS2 MINGW32 Shell** (`mingw32.exe`) and update the package list:
 ```
 pacman -Sy
 pacman -Suu
