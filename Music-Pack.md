@@ -1,2 +1,0 @@
-The Music Pack add-on for Crispy Doom replaces the SDL2_mixer.dll by the one is linked to libfluidsynth-2.dll and libmodplug-1.dll with all their respective dependencies and includes a free fluidsynth soundfont TimGM6mb.sf2 as well as BAT-files to launch the game replacing native MIDI with the soundfont.
-It can be downloaded [here](https://www.doomworld.com/applications/core/interface/file/attachment.php?id=64567).
