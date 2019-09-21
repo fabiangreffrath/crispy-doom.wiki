@@ -327,7 +327,7 @@ Crispy Doom 5.1 offers some new features and improvements, most of them requeste
  * The 'A secret is revealed!' message isn't shown anymore when the menu is active.
  * The current music now restarts if IDMUS00 is entered.
  * If the D_INTRO music is from a PWAD, and D_INTROA is from a different WAD file, the former is played, as galileo31dos01 pointed out.
- * The INTERCEPTS limit has been removed.
+ * The INTERCEPTS limit has been removed (i.e. the overflow of Vanilla INTERCEPTS limit = 128 is still emulated like in Chocolate Doom to maintain network and demo compatibility, but Crispy won't crash unlike Chocolate if the value goes beyond Choco's extended limit = 189).
  * The inverted palette effect is now disabled when the player dies (e.g. when telefragged while having the Invulnerability power-up).
  * The yellow bonus palette is now reset and never shown if the player dies.
 
