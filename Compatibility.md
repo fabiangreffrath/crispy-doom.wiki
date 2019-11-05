@@ -6,6 +6,8 @@
 
  * If you are going to share savegames between Crispy Doom and Chocolate Doom, make sure to load all PWADs with the `-merge` parameter in the latter.
 
- * The Crispy HUD is displayed when `blocksize == 12`, which isn't supported by Chocolate Doom. To retain config file compatibility, quit the game with any other view size.
+ * The Crispy HUD (i.e. fullscreen rendering with only the Status Bar numbers) is displayed when `blocksize >= 12`, which isn't supported by Chocolate Doom. To retain config file compatibility, quit the game with any other view size.
+
+ * Crispy Doom features intermediate Gamma levels which aren't supported by Chocolate Doom. In order to share config files between both ports, make sure to quit Crispy Doom with a Gamma level up to 2, which corresponds to level 4 in Chocolate Doom.
 
  * The "flipped levels" and "SSG available in Doom 1" features introduced in Crispy Doom 1.3 are considered strictly **experimental**! They may produce savegames, demo files or netgames that are not compatible with Chocolate Doom, Vanilla Doom or previous versions of Crispy Doom at all. Furthermore, the `SPECHITS` cheat introduced in Crispy Doom 1.5 may leave a map in a completely inconsistent state and games saved after using it may even cause Vanilla to crash by exceeding static limits.
