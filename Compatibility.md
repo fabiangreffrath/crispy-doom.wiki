@@ -6,7 +6,7 @@
 
  * If you are going to share savegames between Crispy Doom and Chocolate Doom, make sure to load all PWADs with the `-merge` parameter in the latter.
 
- * The Crispy HUD (i.e. fullscreen rendering with only the Status Bar numbers) is displayed when `blocksize >= 12`, which isn't supported by Chocolate Doom. To retain config file compatibility, quit the game with any other view size.
+ * The Crispy HUD (i.e. fullscreen rendering with only the Status Bar numbers) is displayed when `screenblocks >= 12`, which isn't supported by Chocolate Doom. To retain config file compatibility, quit the game with any other view size.
 
  * Crispy Doom features intermediate Gamma levels which aren't supported by Chocolate Doom. In order to share config files between both ports, make sure to quit Crispy Doom with a Gamma level up to 2 (i.e. `usegamma <= 4`), which corresponds to level 4 in Chocolate Doom.
 
