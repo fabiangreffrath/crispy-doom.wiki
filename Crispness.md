@@ -156,20 +156,26 @@ These features provide some tactical advantage by adding to the realism of the g
   Allow looking up and down by vertical mouse movement without the need to hold a dedicated key or mouse button (default: off).
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
-  
-* Negative Player Health
 
-  Allow the player's health to go below 0, to give an impression of the lethal hit's damage (default: off).
+* Player View/Weapon Bobbing
+
+  Set the bobbing amplitude of the player view and the weapon sprites.
+
+  * Full: Player view and weapon sprites are bobbing with full amplitude, as in vanilla Doom (default).
+  * 75%: Player view and weapon sprites are bobbing with their amplitude reduced to 75%, as in the Doom Classic engine of the Doom 3: BFG Edition.
+  * Off: Player view and weapon sprites are not bobbing and remain centered, as in e.g. Wolfenstein 3-D. Obviously, this choice will render the "Weapon Attack Alignment" feature useless.
 
 * Weapon Attack Alignment
 
   When attacking, align the weapon sprite relative to the center of the screen.
   
-  * Horizontal: Center the weapon sprite horizontally, but keep its vertical position.
+  * Off: The weapon sprite's position remains unchanged when attacking, as in vanilla Doom (default).
   * Centered: Center the weapon sprite horizontally and move it up as high as possible.
   * Bobbing: Let the weapon sprite continue to bob as it does while the player is moving.
-  * Bobbing/2: As before, but let the weapon sprite bob with half amplitude.
-  * Off: The weapon sprite's position remains unchanged when attacking, as in vanilla Doom (default).
+
+* Squat Weapon Down on Impact
+
+  Move the weapon sprite down and up again after falling down from a certain height to give a more realistic impression of the impact on the floor (default: off).
   
 * Weapon Recoil Pitch
 
@@ -177,9 +183,9 @@ These features provide some tactical advantage by adding to the realism of the g
 
   **Enabling this feature will cause the sky texture to become vertically stretched.**
 
-* Squat Weapon Down on Impact
+* Negative Player Health
 
-  Move the weapon sprite down and up again after falling down from a certain height to give a more realistic impression of the impact on the floor (default: off).
+  Allow the player's health to go below 0, to give an impression of the lethal hit's damage (default: off).
 
 ## Crosshair
 
