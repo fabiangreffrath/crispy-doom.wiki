@@ -172,8 +172,8 @@ These features provide some tactical advantage by adding to the realism of the g
   When attacking, align the weapon sprite relative to the center of the screen.
   
   * Off: The weapon sprite's position remains unchanged when attacking, as in vanilla Doom (default).
-  * Centered: Center the weapon sprite horizontally when attacking, as in e.g. Jaguar Doom.
-  * Bobbing: Let the weapon sprite continue to bob as it does while the player is moving.
+  * Centered: The weapon sprite gets centered horizontally and pushed up vertically into its idle position, as in e.g. Jaguar Doom.
+  * Bobbing: The weapon sprite continues to bob as it does while the player is moving.
 
 * Squat Weapon Down on Impact
 
