@@ -17,6 +17,10 @@ These options affect the rendering of the internal frame buffer to the game wind
 
   Increase the internal frame buffer's rendering resolution from Doom's original 320x200 to 640x400 pixels (default: on).
 
+* Widescreen Rendering
+
+  Extend the rendered game scene horizontally up to (but not exceeding) a 16:9 ratio (default: off).
+
 * Uncapped Framerate
 
   Update the frame buffer to the game window as soon as possible and interpolate between frames, instead of updating at Doom's original fixed rate of 35 FPS (default: off).
