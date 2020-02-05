@@ -33,12 +33,6 @@ These options affect the rendering of the internal frame buffer to the game wind
 
   Upscale the frame buffer to the game window's resolution by means of linear interpolation (default: on).
 
-* Force Aspect Ratio
-
-  * 4:3: Force the aspect ratio for the game window to match Doom's intended 4:3 ratio (default).
-  * 16:10: Force the aspect ratio for the game window to match the original frame buffer's 16:10 ratio.
-  * Off: Allow any aspect ratio for the game window.
-
 ## Visual
 
 These features change the visual appearance of the game.
