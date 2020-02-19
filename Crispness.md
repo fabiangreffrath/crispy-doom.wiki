@@ -19,7 +19,7 @@ These options affect the rendering of the internal frame buffer to the game wind
 
 * Widescreen Rendering
 
-  Extend the rendered game scene horizontally up to (but not exceeding) a 16:9 ratio (default: off).
+  Extend the rendered game scene horizontally to match the screen's aspect ratio (default: off).
 
 * Uncapped Framerate
 
