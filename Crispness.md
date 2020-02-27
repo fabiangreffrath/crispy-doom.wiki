@@ -21,7 +21,7 @@ These options affect the rendering of the internal frame buffer to the game wind
 
   Extend the rendered game scene horizontally to match the screen's aspect ratio (default: off).
 
-  This feature is only available if "Aspect Ratio Correction" is enabled.
+  This feature is only available if "Aspect Ratio Correction" is enabled in the setup tool. Without preserving an aspect ratio, the window could just be resized arbitrarily wide.
 
 * Uncapped Framerate
 
