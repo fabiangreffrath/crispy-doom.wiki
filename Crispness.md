@@ -21,6 +21,8 @@ These options affect the rendering of the internal frame buffer to the game wind
 
   Extend the rendered game scene horizontally to match the screen's aspect ratio (default: off).
 
+  This feature is only available if "Aspect Ratio Correction" is enabled.
+
 * Uncapped Framerate
 
   Update the frame buffer to the game window as soon as possible and interpolate between frames, instead of updating at Doom's original fixed rate of 35 FPS (default: off).
