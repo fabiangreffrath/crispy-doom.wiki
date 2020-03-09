@@ -12,6 +12,7 @@
     * Please try to configure your speaker setup as plain stereo, even if you actually use a more advanced setup like e.g. 5.1 Surround.
     * It may help to disable SFX resampling by setting the `use_libsamplerate` key to `0` in `crispy-doom.cfg`.
     * It may help to update your sound card driver to a version that functions properly with the new Windows Audio Session API ("WASAPI") which SDL (>= 2.0.6) uses as its default backend.
+    * Replacing the SDL2 DLLs with [older versions](https://github.com/fabiangreffrath/crispy-doom/wiki/Sound-pitch-fix-&-Music-Pack) may help.
 
  * **The music volume slider also changes the SFX volume.**
  
