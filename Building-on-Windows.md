@@ -9,7 +9,7 @@ pacman -Scc
 ```
 3. Install some pre-requisites for the build system:
 ```
-pacman -S base-devel git
+pacman -S base-devel git zip
 ```
 4. Install the **entire** 32-bit compiler toolchain:
 ```
@@ -18,6 +18,9 @@ pacman -S mingw-w64-i686-toolchain
 5. Install all mandatory and optional build dependencies:
 ```
 pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_mixer mingw-w64-i686-SDL2_net 
-pacman -S mingw-w64-i686-libpng mingw-w64-i686-libsamplerate mingw-w64-i686-python{2,3}-pillow
+pacman -S mingw-w64-i686-libpng mingw-w64-i686-libsamplerate mingw-w64-i686-python-pillow
 ```
+
+Additionally, the [pandoc](https://github.com/jgm/pandoc) package may get installed to convert some documentation into HTML format, though this is strictly optional.
+
 At this point you should be able to clone the Crispy Doom source code repository from the GitHub project page and compile the sources.
