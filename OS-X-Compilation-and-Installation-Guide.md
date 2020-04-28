@@ -103,7 +103,10 @@ Crispy Doom needs certain software installed on your system in order to work cor
 
 One by one, this command installs the software you'll need for running Crispy Doom.
 
-2D: Crispy Doom
+For mp3 & flac sound support, `brew install sdl2_mixer` (homebrew's current way of installing the sdl2_mixer package) will not work.
+Instead, install sdl2_mixer with `brew install --with-flac --with-mpg123 https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb` (or some alternative brew formula).
+
+### 2D: Crispy Doom
 Last but not least, we need to get the source code for Crispy Doom.  Go to the Crispy Doom homepage and click the green "clone or download" button.  Click "download ZIP" and download the file.  Then in your downloads folder double click it to "unzip" the contents.  Now you'll have a folder titled "crispy-doom-master", and we're ready to begin compiling.
 
 
