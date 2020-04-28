@@ -36,12 +36,12 @@ Next, you need to install "XCode", which is a program from Apple used in softwar
 Sign in with your AppleID, download the app and install it.
 
 ### 2C: Homebrew
-[Part 1]
+#### Part 1
 The next program we'll need to install is Homebrew.  Homebrew is a package-manager which can be used to install/uninstall various software onto your computer.  Install Homebrew using the instructions at their website here:
 
 [https://brew.sh/](https://brew.sh/)
 
-[Part 2]
+#### Part 2
 This next step I can't remember if Homebrew automatically does for you or not, but there's an easy way to check.  When you tell your computer to run an executable file, it looks for the program's files in several folders.  This is called your system path.  It checks the system path in a set order, and runs the first file it comes across that matches.  So even if you have two copies of "Program A", whichever one is first in the system path is the one that will be run.  Essentially, we need to tell the computer to look in the folders that Homebrew uses first when it's looking to run a file.
 
 In your terminal, type this command:
@@ -57,12 +57,12 @@ If the output says:
 
 Then we have to manually tell the computer what to do, so keep reading.
 
-[Part 3]
+#### Part 3
 Originally, computers were entirely text-based.  You interacted with the operating system through typing commands into a Terminal; this is known as a "command line interface (CLI)".  Now, operating systems usually interact with you through pictures and mouse clicks; these are called "Graphical User Interfaces (GUIs)".  Just like your can tell your computer to open an app by clicking on it (a GUI), you can tell it to open the same app by entering a specific command into the Terminal (a CLI).  Your terminal application is really just a CLI for interacting with your computer.
 
 The program that interprets the written commands in a CLI is called the "shell".  We are going to edit your "shell profile", which gives instructions to the shell about how to interact with your computer.  There are several popular ones in use.  When Mac updated to Catalina, they started using "zsh" as the default shell; prior to that, Mac had always used the "bash" shell.  So based on what operating system you're using, follow the corresponding instructions.
 
-Bash:
+##### Bash:
 We are going to be editing the .bash_profile.  Shells refer to folders as "directories", so from here on out I will be using that term when working in terminal as well.  Open Finder, and go to your home directory.  Look for a file called ".bash_profile".  If it's there, double click it and open it.  If not, which is most likely the case, we're going to create it.
 
 To create the file, open up your Terminal application.  It should automatically be in your home directory, but just in case we're going to be sure. Type "cd" into the terminal and hit enter.  "cd" stands for change directory, or go to this folder.  Entering "cd" on it's own will bring your terminal back to the home directory by default.  Now type "touch .bash_profile".  This tells your computer "create an empty filer and name it .bash_profile."  Now go back to your Finder window and open the file.
@@ -79,7 +79,7 @@ Go back into Terminal, and in the home directory run the command:
 
 This means "reload the instructions you use on what to do", since we just changed them. Minimize or exit out of your terminal, and go to the next part.
 
-Zsh:
+##### Zsh:
 We are going to be editing the .zshrc.  Shells refer to folders as "directories", so from here on out I will be using that term when working in terminal as well.  Open Finder, and go to your home directory.  Look for a file called ".zshrc".  If it's there, double click it and open it.  If not, which is most likely the case, we're going to create it.
 
 To create the file, open up your Terminal application.  It should automatically be in your home directory, but just in case we're going to be sure. Type "cd" into the terminal and hit enter.  "cd" means change directory, or go to this folder.  Entering "cd" on it's own will bring your terminal back to the home directory by default.  Now type "touch .zshrc".  This tells your computer "create an empty file in the home directory, and name it .zshrc."  Now go back to your Finder window and open the file.
@@ -96,7 +96,7 @@ Go back into Terminal, and in the home directory run the command:
 
 This means "reload the instructions you use on what to do", since we just changed them. Minimize or exit out of your terminal, and go to the next part.
 
-[Part 4]
+#### Part 4
 Crispy Doom needs certain software installed on your system in order to work correctly.  So we need to install that software ourself, and Homebrew is the tool we are going to use.  Enter this command into the terminal:
 
 `brew install libpng; brew install libsamplerate; brew install sdl2; brew install sdl2_mixer; brew install sdl2_net; brew install pkg-config`
