@@ -10,7 +10,7 @@ This may be your first experience using the terminal (found in /Applications/Uti
 
 ## Step 1: GAMES
 
-First things first, you need to have the games in order to use Crispy Doom.  They are available for purchase through both Steam and GOG.  If you don't want to pay for them, there are free shareware versions available to play (links to these can be found on the Crispy Doom homepage:
+First things first, you need to have the games in order to use Crispy Doom.  They are available for purchase through both Steam and GOG.  If you don't want to pay for them, there are free shareware versions available to play. Links to these can be found on the Crispy Doom homepage:
 
 [https://github.com/fabiangreffrath/crispy-doom](https://github.com/fabiangreffrath/crispy-doom)
 
@@ -103,8 +103,7 @@ Crispy Doom needs certain software installed on your system in order to work cor
 
 One by one, this command installs the software you'll need for running Crispy Doom.
 
-For mp3 & flac sound support, `brew install sdl2_mixer` (homebrew's current way of installing the sdl2_mixer package) will not work.
-Instead, install sdl2_mixer with `brew install --with-flac --with-mpg123 https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb` (or some alternative brew formula).
+For MP3 & FLAC sound support, `brew install sdl2_mixer` (homebrew's current way of installing the sdl2_mixer package) will not work. Instead, install sdl2_mixer with `brew install --with-flac --with-mpg123 https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb` (or any other alternative brew formula).
 
 ### 2D: Crispy Doom
 Last but not least, we need to get the source code for Crispy Doom.  Go to the Crispy Doom homepage and click the green "clone or download" button.  Click "download ZIP" and download the file.  Then in your downloads folder double click it to "unzip" the contents.  Now you'll have a folder titled "crispy-doom-master", and we're ready to begin compiling.
@@ -142,7 +141,7 @@ make install
 
 And you have officially installed your first self-compiled program!
 
-Hang on to the crispy-doom-master folder, because if you ever want to uninstall it, all you have to do is enter that directory in terminal and type: make uninstall.
+Hang on to the crispy-doom-master folder, because if you ever want to uninstall it, all you have to do is enter that directory in terminal and type: `make uninstall`.
 
 Running Crispy Doom will need to be done from the command line, but consider creating some shell scripts to automate the process for you, that way it's just an icon you can double click.
 
