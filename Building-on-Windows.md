@@ -1,4 +1,4 @@
-The recommended way to build Crispy Doom on Windows is to use the MinGW-w64 compiler in an [MSYS2](https://www.msys2.org/) environment. Follow these steps for compiling 32-bit binaries with GCC (some steps may differ for other build targets, e.g. 64-bit GCC or Clang):
+The recommended way (i.e. what its developer does) to build Crispy Doom on Windows is to use the MinGW-w64 compiler in an [MSYS2](https://www.msys2.org/) environment. Follow these steps for compiling 32-bit binaries with GCC (some steps may differ for other build targets, e.g. you'll have to replace all instances of `w32` with `w64` and `i686` with `x86_64` in steps 2, 4 and 5 in case you want to do a 64-bit GCC build):
 
 1. Download and install [MSYS2](https://www.msys2.org/).
 2. Open the **MSYS2 MINGW32 Shell** (`mingw32.exe`) and update the package list:
@@ -31,6 +31,8 @@ Additionally, the [pandoc](https://github.com/jgm/pandoc) package may get instal
 git clone https://github.com/fabiangreffrath/crispy-doom.git
 cd crispy-doom
 ```
+
+If this doesn't work for some odd reason, try to replace the `https` protocol with plain `http`.
 
 7. Bootstrap, configure and compile the sources (this may take some time). The resulting binaries will be in the `src/` directory:
 ```
