@@ -13,7 +13,7 @@ pacman -S base-devel git zip
 ```
 4. Install the 32-bit compiler toolchain:
 ```
-pacman -S mingw-w64-i686-toolchain
+pacman -S mingw-w64-i686-autotools mingw-w64-i686-toolchain
 ```
 
 Certain compilers may be omitted by adding e.g. `--ignore=mingw-w64-i686-gcc-ada,mingw-w64-i686-gcc-fortran,mingw-w64-i686-gcc-libgfortran,mingw-w64-i686-gcc-objc --needed` to the command line.
