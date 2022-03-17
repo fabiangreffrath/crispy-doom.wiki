@@ -48,3 +48,8 @@ If you are feeling adventurous, you may pass the `--enable-truecolor` parameter 
 git pull
 make
 ```
+
+Usually, Crispy is built with debugging symbols. To strip some bloat off the binaries, call this:
+```
+strip src/*.exe
+```
