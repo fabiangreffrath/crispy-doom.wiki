@@ -26,4 +26,23 @@ pacman -S mingw-w64-i686-libpng mingw-w64-i686-libsamplerate mingw-w64-i686-pyth
 
 Additionally, the [pandoc](https://github.com/jgm/pandoc) package may get installed to convert some documentation into HTML format, though this is strictly optional.
 
-At this point you should be able to clone the Crispy Doom source code repository from the GitHub project page and compile the sources.
+6. Next, clone the Crispy Doom source code repository from the GitHub project page:
+```
+git clone https://github.com/fabiangreffrath/crispy-doom.git
+cd crispy-doom
+```
+
+7. Bootstrap, configure and compile the sources (this may take some time). The resulting binaries will be in the `src/` directory:
+```
+autoreconf -fiv
+./configure
+make
+```
+
+If you are feeling adventurous, you may pass the `--enable-truecolor` parameter to the `./configure` call to build the experimental truecolor renderer (Doom only).
+
+8. To keep your sources and binaries updated, run the following in the source directory:
+```
+git pull
+make
+```
