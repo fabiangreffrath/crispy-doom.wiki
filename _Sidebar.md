@@ -4,10 +4,10 @@
 * [Building on Mac](Building-on-Mac)
 
 ### In-Game
-* [Cheats](New-Cheats)
-* [Controls](New-Controls)
+* [New Cheats](New-Cheats)
+* [New Controls](New-Controls)
 * [Crispness Menu](Crispness-Menu)
-* [Command-line Parameters](New-Command-line-Parameters)
+* [New Command-line Parameters](New-Command-line-Parameters)
 
 ##
 * [Compatibility](Compatibility)
