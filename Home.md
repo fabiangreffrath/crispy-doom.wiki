@@ -1,1 +1,1 @@
-Welcome to the crispy-doom wiki!
+Welcome to the Crispy Doom wiki!
